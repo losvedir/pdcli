@@ -1,0 +1,41 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/event_orchestrations/b7192c49-a9a0-4559-aac5-4a1d9bea6d37"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "orchestration": {
+        "created_at": "2026-04-12T15:51:22Z",
+        "created_by": {
+          "id": "PGWQHXP",
+          "self": "https://api.pd-staging.com/users/PGWQHXP",
+          "type": "user_reference"
+        },
+        "description": "Created by pdcli test suite",
+        "id": "b7192c49-a9a0-4559-aac5-4a1d9bea6d37",
+        "integrations": [
+          {
+            "id": "47607130-ed85-4e8c-b190-3cdc04217f9c",
+            "label": "pdcli test orchestration Default Integration",
+            "parameters": {
+              "routing_key": "R0258ES6WQZ1S5PRPMI78D7GR055K75O",
+              "type": "global"
+            }
+          }
+        ],
+        "name": "pdcli test orchestration",
+        "self": "https://api.pd-staging.com/event_orchestrations/b7192c49-a9a0-4559-aac5-4a1d9bea6d37",
+        "team": null,
+        "updated_at": "2026-04-12T15:51:22Z",
+        "updated_by": {
+          "id": "PGWQHXP",
+          "self": "https://api.pd-staging.com/users/PGWQHXP",
+          "type": "user_reference"
+        },
+        "version": "BRNilzeXXcEJ6VGGNMw359X.NhC1uobf"
+      }
+    }
+  }
+}

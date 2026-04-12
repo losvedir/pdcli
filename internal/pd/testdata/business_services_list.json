@@ -1,0 +1,43 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/business_services"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "business_services": [
+        {
+          "description": "This holds all the business documents",
+          "html_url": null,
+          "id": "P1EYD9G",
+          "name": "Briefcase",
+          "point_of_contact": "Gabe",
+          "self": "https://api.pagerduty.com/business_services/P1EYD9G",
+          "summary": "Briefcase",
+          "team": {
+            "id": "P8YCWM9",
+            "self": "https://api.pagerduty.com/teams/P8YCWM9",
+            "type": "team_reference"
+          },
+          "type": "business_service"
+        },
+        {
+          "description": "Updated by pdcli test",
+          "html_url": null,
+          "id": "PGAW7MI",
+          "name": "pdcli test business service (updated)",
+          "point_of_contact": "pdcli-test@example.com",
+          "self": "https://api.pagerduty.com/business_services/PGAW7MI",
+          "summary": "pdcli test business service (updated)",
+          "team": null,
+          "type": "business_service"
+        }
+      ],
+      "limit": 100,
+      "more": false,
+      "offset": 0,
+      "total": null
+    }
+  }
+}

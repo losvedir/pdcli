@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/event_orchestrations/b7192c49-a9a0-4559-aac5-4a1d9bea6d37/enablements"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "enablements": [
+        {
+          "enabled": true,
+          "feature": "aiops",
+          "updated_at": null
+        }
+      ]
+    }
+  }
+}

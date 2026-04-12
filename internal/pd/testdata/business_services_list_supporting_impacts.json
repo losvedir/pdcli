@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/business_services/PGAW7MI/supporting_services/impacts"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "limit": 25,
+      "more": false,
+      "services": []
+    }
+  }
+}

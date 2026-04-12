@@ -1,0 +1,44 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/event_orchestrations/b7192c49-a9a0-4559-aac5-4a1d9bea6d37/cache_variables",
+    "body": {
+      "cache_variable": {
+        "configuration": {
+          "regex": ".*",
+          "source": "event.summary",
+          "ttl_seconds": 60,
+          "type": "recent_value"
+        },
+        "name": "pdcli_test_cv"
+      }
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "cache_variable": {
+        "conditions": [],
+        "configuration": {
+          "regex": ".*",
+          "source": "event.summary",
+          "type": "recent_value"
+        },
+        "created_at": "2026-04-12T15:51:26Z",
+        "created_by": {
+          "id": "PGWQHXP",
+          "self": "https://api.pd-staging.com/users/PGWQHXP",
+          "type": "user_reference"
+        },
+        "id": "b88281c2-04e5-4a32-857b-2613b1280fff",
+        "name": "pdcli_test_cv",
+        "updated_at": "2026-04-12T15:51:26Z",
+        "updated_by": {
+          "id": "PGWQHXP",
+          "self": "https://api.pd-staging.com/users/PGWQHXP",
+          "type": "user_reference"
+        }
+      }
+    }
+  }
+}

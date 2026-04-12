@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/audit/records"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "limit": 25,
+      "next_cursor": null,
+      "records": []
+    }
+  }
+}

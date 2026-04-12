@@ -1,0 +1,250 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/escalation_policies"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "escalation_policies": [
+        {
+          "created_at": "2023-09-06T16:19:42Z",
+          "description": null,
+          "escalation_rules": [
+            {
+              "escalation_delay_in_minutes": 30,
+              "id": "PDD9KBC",
+              "targets": [
+                {
+                  "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+                  "id": "PGWQHXP",
+                  "self": "https://api.pd-staging.com/users/PGWQHXP",
+                  "summary": "Gabriel Durazo",
+                  "type": "user_reference"
+                }
+              ]
+            }
+          ],
+          "html_url": "https://pdt-gaberduty.pd-staging.com/escalation_policies/PIU0G7U",
+          "id": "PIU0G7U",
+          "name": "Alerts+Incidents-ep",
+          "num_loops": 0,
+          "on_call_handoff_notifications": "if_has_services",
+          "privilege": null,
+          "self": "https://api.pd-staging.com/escalation_policies/PIU0G7U",
+          "services": [
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+              "id": "PPVUD2L",
+              "self": "https://api.pd-staging.com/services/PPVUD2L",
+              "summary": "Alerts+Incidents",
+              "type": "service_reference"
+            }
+          ],
+          "summary": "Alerts+Incidents-ep",
+          "teams": [],
+          "type": "escalation_policy",
+          "updated_at": "2023-09-06T16:19:44Z"
+        },
+        {
+          "created_at": "2023-04-14T14:32:07Z",
+          "description": null,
+          "escalation_rules": [
+            {
+              "escalation_delay_in_minutes": 30,
+              "id": "PBY61FR",
+              "targets": [
+                {
+                  "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+                  "id": "PGWQHXP",
+                  "self": "https://api.pd-staging.com/users/PGWQHXP",
+                  "summary": "Gabriel Durazo",
+                  "type": "user_reference"
+                }
+              ]
+            }
+          ],
+          "html_url": "https://pdt-gaberduty.pd-staging.com/escalation_policies/PS2U0JG",
+          "id": "PS2U0JG",
+          "name": "Gabe's Service-ep",
+          "num_loops": 0,
+          "on_call_handoff_notifications": "if_has_services",
+          "privilege": null,
+          "self": "https://api.pd-staging.com/escalation_policies/PS2U0JG",
+          "services": [
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/P370IXK",
+              "id": "P370IXK",
+              "self": "https://api.pd-staging.com/services/P370IXK",
+              "summary": "Gabe's Service",
+              "type": "service_reference"
+            }
+          ],
+          "summary": "Gabe's Service-ep",
+          "teams": [],
+          "type": "escalation_policy",
+          "updated_at": "2023-04-14T14:32:09Z"
+        },
+        {
+          "created_at": "2022-11-02T15:13:04Z",
+          "description": "",
+          "escalation_rules": [
+            {
+              "escalation_delay_in_minutes": 30,
+              "id": "P4JKGAG",
+              "targets": [
+                {
+                  "html_url": "https://pdt-gaberduty.pd-staging.com/schedules/PWMK4H4",
+                  "id": "PWMK4H4",
+                  "self": "https://api.pd-staging.com/schedules/PWMK4H4",
+                  "summary": "All Bob All The Time",
+                  "type": "schedule_reference"
+                }
+              ]
+            }
+          ],
+          "html_url": "https://pdt-gaberduty.pd-staging.com/escalation_policies/P4SSW58",
+          "id": "P4SSW58",
+          "name": "Notify Bob",
+          "num_loops": 0,
+          "on_call_handoff_notifications": "if_has_services",
+          "privilege": null,
+          "self": "https://api.pd-staging.com/escalation_policies/P4SSW58",
+          "services": [
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PJ3SKRT",
+              "id": "PJ3SKRT",
+              "self": "https://api.pd-staging.com/services/PJ3SKRT",
+              "summary": "Has Broken Webhook",
+              "type": "service_reference"
+            },
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PRBRMKC",
+              "id": "PRBRMKC",
+              "self": "https://api.pd-staging.com/services/PRBRMKC",
+              "summary": "Webhook Composition System (WCS)",
+              "type": "service_reference"
+            },
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PFU4JC3",
+              "id": "PFU4JC3",
+              "self": "https://api.pd-staging.com/services/PFU4JC3",
+              "summary": "Webhook returns 500",
+              "type": "service_reference"
+            }
+          ],
+          "summary": "Notify Bob",
+          "teams": [
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/teams/P4MRW9J",
+              "id": "P4MRW9J",
+              "self": "https://api.pd-staging.com/teams/P4MRW9J",
+              "summary": "Toe Teetalers",
+              "type": "team_reference"
+            }
+          ],
+          "type": "escalation_policy",
+          "updated_at": "2022-11-02T15:13:06Z"
+        },
+        {
+          "created_at": "2022-11-02T15:12:44Z",
+          "description": "",
+          "escalation_rules": [
+            {
+              "escalation_delay_in_minutes": 30,
+              "id": "PP5WI2W",
+              "targets": [
+                {
+                  "html_url": "https://pdt-gaberduty.pd-staging.com/schedules/PE8W68H",
+                  "id": "PE8W68H",
+                  "self": "https://api.pd-staging.com/schedules/PE8W68H",
+                  "summary": "All Gabe All The Time",
+                  "type": "schedule_reference"
+                }
+              ]
+            }
+          ],
+          "html_url": "https://pdt-gaberduty.pd-staging.com/escalation_policies/POB1XWL",
+          "id": "POB1XWL",
+          "name": "Notify Gabe",
+          "num_loops": 0,
+          "on_call_handoff_notifications": "if_has_services",
+          "privilege": null,
+          "self": "https://api.pd-staging.com/escalation_policies/POB1XWL",
+          "services": [
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/P7W6Q9U",
+              "id": "P7W6Q9U",
+              "self": "https://api.pd-staging.com/services/P7W6Q9U",
+              "summary": "Incident-Only Service to migrate",
+              "type": "service_reference"
+            }
+          ],
+          "summary": "Notify Gabe",
+          "teams": [
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/teams/P8YCWM9",
+              "id": "P8YCWM9",
+              "self": "https://api.pd-staging.com/teams/P8YCWM9",
+              "summary": "Head Honchos",
+              "type": "team_reference"
+            }
+          ],
+          "type": "escalation_policy",
+          "updated_at": "2022-11-02T15:12:46Z"
+        },
+        {
+          "created_at": "2022-11-28T19:55:44Z",
+          "description": "",
+          "escalation_rules": [
+            {
+              "escalation_delay_in_minutes": 30,
+              "id": "PQD14S6",
+              "targets": [
+                {
+                  "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+                  "id": "PGWQHXP",
+                  "self": "https://api.pd-staging.com/users/PGWQHXP",
+                  "summary": "Gabriel Durazo",
+                  "type": "user_reference"
+                }
+              ]
+            }
+          ],
+          "html_url": "https://pdt-gaberduty.pd-staging.com/escalation_policies/PXU4IOO",
+          "id": "PXU4IOO",
+          "name": "Super Secret Escalation Policy",
+          "num_loops": 0,
+          "on_call_handoff_notifications": "if_has_services",
+          "privilege": null,
+          "self": "https://api.pd-staging.com/escalation_policies/PXU4IOO",
+          "services": [
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/P88ZRYC",
+              "id": "P88ZRYC",
+              "self": "https://api.pd-staging.com/services/P88ZRYC",
+              "summary": "Super Secret Service",
+              "type": "service_reference"
+            }
+          ],
+          "summary": "Super Secret Escalation Policy",
+          "teams": [
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/teams/PD0DUT0",
+              "id": "PD0DUT0",
+              "self": "https://api.pd-staging.com/teams/PD0DUT0",
+              "summary": "Super Secret Team",
+              "type": "team_reference"
+            }
+          ],
+          "type": "escalation_policy",
+          "updated_at": "2022-11-28T19:55:46Z"
+        }
+      ],
+      "limit": 25,
+      "more": false,
+      "offset": 0,
+      "total": null
+    }
+  }
+}

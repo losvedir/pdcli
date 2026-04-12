@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/business_services/PGAW7MI/subscribers"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "account_id": "P0QR90Y",
+      "limit": 100,
+      "more": false,
+      "offset": 0,
+      "subscribers": [],
+      "total": 0
+    }
+  }
+}

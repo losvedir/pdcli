@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/audit/records",
+    "query": "limit=5\u0026root_resource_types%5B%5D=users"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "limit": 5,
+      "next_cursor": null,
+      "records": []
+    }
+  }
+}

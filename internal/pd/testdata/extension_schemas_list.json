@@ -1,0 +1,775 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/extension_schemas"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "extension_schemas": [
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {
+            "sync_options": {
+              "default": "sync_all",
+              "help_tip": "\"Sync All Incidents\" will sync all new incidents to your ServiceNow instance. \"Manual Sync\" allows you to choose which incidents you want to sync, by adding the option to \"Sync with ServiceNow\" on the incident details page.",
+              "label": "Sync Options",
+              "options": [
+                {
+                  "label": "Sync All Incidents",
+                  "value": "sync_all"
+                },
+                {
+                  "label": "Manually Sync Incidents",
+                  "value": "manual_sync"
+                }
+              ],
+              "type": "select"
+            },
+            "target": {
+              "label": "ServiceNow URL",
+              "placeholder": "https://..."
+            }
+          },
+          "description": "ServiceNow is a powerful platform-as-a-service, which offers advanced automation and process workflow for the enterprise environment. With this extension, you will be able to leverage ServiceNow’s workflow and ticketing capabilities with PagerDuty’s robust on-call scheduling, notifications and escalations.",
+          "features": [],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "https://pdpartner.s3.amazonaws.com/servicenow/snow_new.png",
+          "id": "PVW3TPM",
+          "key": "servicenow_v35_selective_sync",
+          "label": "ServiceNow (v3.5)",
+          "logo_url": "https://s3.amazonaws.com/pdpartner/extensions/servicenow.png",
+          "self": "https://api.pd-staging.com/extension_schemas/PVW3TPM",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign",
+            "annotate"
+          ],
+          "summary": "ServiceNow (v3.5)",
+          "type": "extension_schema",
+          "url": "https://api.oet.pd-staging.com/staging/oet?oet=selective-sync"
+        },
+        {
+          "addon": {
+            "html_url": null,
+            "id": "PIRQQHS",
+            "self": "https://api.pd-staging.com/base_addons/PIRQQHS",
+            "summary": "Google Calendar",
+            "type": "addon_reference"
+          },
+          "authorizable": false,
+          "buttons": [],
+          "config": {},
+          "description": "Google Calendar Integration (test test test)",
+          "features": [],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "https://pdpartner.s3.amazonaws.com/extensions_portal/google_calendar_icon_2020.png",
+          "id": "PVLAG75",
+          "key": "google_calendar",
+          "label": "Google Calendar",
+          "logo_url": null,
+          "self": "https://api.pd-staging.com/extension_schemas/PVLAG75",
+          "send_types": [
+            "custom"
+          ],
+          "summary": "Google Calendar",
+          "type": "extension_schema",
+          "url": ""
+        },
+        {
+          "addon": {
+            "html_url": null,
+            "id": "PK0OW6S",
+            "self": "https://api.pd-staging.com/base_addons/PK0OW6S",
+            "summary": "Jira Cloud",
+            "type": "addon_reference"
+          },
+          "authorizable": false,
+          "buttons": [
+            {
+              "active_description": "Create a new issue in JIRA for this incident",
+              "active_label": "Create Jira Issue",
+              "completion": "external_reference",
+              "inactive_description": "View the JIRA issue for this incident",
+              "inactive_label": "View Jira Issue"
+            }
+          ],
+          "config": {},
+          "description": "Create Jira issues from PagerDuty to provide additional visibility and tracking",
+          "features": [
+            "enable_basic_ticketing_integrations"
+          ],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "https://s3.amazonaws.com/pdpartner/atlassian/jira_software_logo.png",
+          "id": "PISW0A8",
+          "key": "jira",
+          "label": "Jira Cloud",
+          "logo_url": "https://s3.amazonaws.com/pdpartner/atlassian/jira_software_300.png",
+          "self": "https://api.pd-staging.com/extension_schemas/PISW0A8",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "reopen",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign",
+            "annotate",
+            "custom"
+          ],
+          "summary": "Jira Cloud",
+          "type": "extension_schema",
+          "url": "https://jira-cloud.apps.{rootDomain}/integration/webwooks/pagerduty"
+        },
+        {
+          "addon": {
+            "html_url": null,
+            "id": "PRAHZSD",
+            "self": "https://api.pd-staging.com/base_addons/PRAHZSD",
+            "summary": "Amazon EventBridge",
+            "type": "addon_reference"
+          },
+          "authorizable": false,
+          "buttons": [],
+          "config": {
+            "arn": {
+              "encrypted": true,
+              "label": "Event Source ARN",
+              "placeholder": "Event Source ARN",
+              "type": "password"
+            }
+          },
+          "description": "Deliver Incident Webhooks to Amazon EventBridge",
+          "features": [],
+          "guide_url": "https://support.pagerduty.com/docs/amazon-eventbridge-integration-guide",
+          "html_url": null,
+          "icon_url": "https://pdpartner.s3.amazonaws.com/extensions/aws-eventbridge.png",
+          "id": "PUHYNNK",
+          "key": "amazon_bridge",
+          "label": "Amazon EventBridge",
+          "logo_url": null,
+          "self": "https://api.pd-staging.com/extension_schemas/PUHYNNK",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign",
+            "annotate",
+            "custom"
+          ],
+          "summary": "Amazon EventBridge",
+          "type": "extension_schema",
+          "url": "https://api.oet.pd-staging.com/staging/oet?oet=amazon-eventbridge"
+        },
+        {
+          "addon": {
+            "html_url": null,
+            "id": "PVW3TPM",
+            "self": "https://api.pd-staging.com/base_addons/PVW3TPM",
+            "summary": "Custom Incident Actions",
+            "type": "addon_reference"
+          },
+          "authorizable": false,
+          "buttons": [],
+          "config": {},
+          "description": "Send all webhooks, and show a custom action on incidents",
+          "features": [],
+          "guide_url": "https://support.pagerduty.com/main/docs/custom-incident-actions",
+          "html_url": null,
+          "icon_url": "https://s3.amazonaws.com/pdpartner/custom_action_icon.png",
+          "id": "PBIS5NX",
+          "key": "custom_webhook",
+          "label": "Custom Incident Action",
+          "logo_url": "https://s3.amazonaws.com/pdpartner/custom_action_logo.png",
+          "self": "https://api.pd-staging.com/extension_schemas/PBIS5NX",
+          "send_types": [
+            "custom"
+          ],
+          "summary": "Custom Incident Action",
+          "type": "extension_schema",
+          "url": ""
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {},
+          "description": "",
+          "features": [],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "",
+          "id": "PNYM8J7",
+          "key": "test-webhooks",
+          "label": "Extension for webhooks testing",
+          "logo_url": null,
+          "self": "https://api.pd-staging.com/extension_schemas/PNYM8J7",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "reopen",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign",
+            "annotate",
+            "custom"
+          ],
+          "summary": "Extension for webhooks testing",
+          "type": "extension_schema",
+          "url": "https://20f5d01917fb.ngrok.io/test-endpoint?rootDomain={rootDomain}"
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {},
+          "description": "V2 webhooks",
+          "features": [],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "https://s3.amazonaws.com/pdpartner/webhook.png",
+          "id": "PJFWPEP",
+          "key": "generic_v2_webhook",
+          "label": "Generic V2 Webhook",
+          "logo_url": "https://s3.amazonaws.com/pdpartner/generic_webook_logo_75px.png",
+          "self": "https://api.pd-staging.com/extension_schemas/PJFWPEP",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "reopen",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign",
+            "annotate"
+          ],
+          "summary": "Generic V2 Webhook",
+          "type": "extension_schema",
+          "url": ""
+        },
+        {
+          "addon": {
+            "html_url": null,
+            "id": "PRJFSAZ",
+            "self": "https://api.pd-staging.com/base_addons/PRJFSAZ",
+            "summary": "Jira Server",
+            "type": "addon_reference"
+          },
+          "authorizable": false,
+          "buttons": [],
+          "config": {},
+          "description": "Create Jira issues from PagerDuty to provide additional visibility and tracking.",
+          "features": [
+            "enable_basic_ticketing_integrations"
+          ],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "https://s3.amazonaws.com/pdpartner/atlassian/jira_software_logo.png",
+          "id": "PKBGC8U",
+          "key": "jira_server",
+          "label": "Jira Server",
+          "logo_url": "https://s3.amazonaws.com/pdpartner/atlassian/jira_software_300.png",
+          "self": "https://api.pd-staging.com/extension_schemas/PKBGC8U",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "annotate",
+            "custom"
+          ],
+          "summary": "Jira Server",
+          "type": "extension_schema",
+          "url": "https://api.oet.pd-staging.com/staging/oet?oet=jira-server"
+        },
+        {
+          "addon": {
+            "html_url": null,
+            "id": "PRJFSAZ",
+            "self": "https://api.pd-staging.com/base_addons/PRJFSAZ",
+            "summary": "Jira Server",
+            "type": "addon_reference"
+          },
+          "authorizable": false,
+          "buttons": [],
+          "config": {
+            "signature": {
+              "encrypted": true,
+              "label": "Signature generated by JIRA Integration",
+              "type": "password"
+            }
+          },
+          "description": "Jira Server integration v4 (STG)",
+          "features": [
+            "enable_basic_ticketing_integrations"
+          ],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "https://pdpartner.s3.amazonaws.com/extensions_portal/jira-logo-new.png",
+          "id": "P8F8K54",
+          "key": "jira_v4",
+          "label": "Jira v4",
+          "logo_url": null,
+          "self": "https://api.pd-staging.com/extension_schemas/P8F8K54",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "reopen",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign",
+            "annotate"
+          ],
+          "summary": "Jira v4",
+          "type": "extension_schema",
+          "url": "https://app.{rootDomain}/integration-jira-service/webhooks/pagerduty"
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {
+            "channel": {
+              "label": "Channel",
+              "placeholder": "e.g. town-square or @username"
+            },
+            "endpoint_url": {
+              "label": "Mattermost webhook url",
+              "placeholder": "https://mattermost.com:8065/hooks/..."
+            }
+          },
+          "description": "Receive incident updates in a Mattermost channel of your choice.",
+          "features": [],
+          "guide_url": "https://mattermost.com/blog/mattermost-recipe-handling-incidents-with-mattermost/",
+          "html_url": null,
+          "icon_url": "https://s3.amazonaws.com/pdpartner/mattermost_icon.png",
+          "id": "PW7YZS1",
+          "key": "mattermost",
+          "label": "Mattermost",
+          "logo_url": "https://s3.amazonaws.com/pdpartner/mattermost_logo.png",
+          "self": "https://api.pd-staging.com/extension_schemas/PW7YZS1",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign"
+          ],
+          "summary": "Mattermost",
+          "type": "extension_schema",
+          "url": "https://api.oet.pd-staging.com/staging/oet?oet=mattermost"
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {},
+          "description": "michael test",
+          "features": [],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "",
+          "id": "PRJFSAZ",
+          "key": "mviveros_test",
+          "label": "Michael Test",
+          "logo_url": "",
+          "self": "https://api.pd-staging.com/extension_schemas/PRJFSAZ",
+          "send_types": [
+            "trigger"
+          ],
+          "summary": "Michael Test",
+          "type": "extension_schema",
+          "url": "https://api.oet.pd-staging.com/staging/oet?oet=aaaaaaaa"
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {
+            "and": {
+              "less": "yaml"
+            },
+            "some": {
+              "more": "json"
+            }
+          },
+          "description": "So you can send your incidents to MySpace",
+          "features": [],
+          "guide_url": "https://zxcvzxcvbnm,",
+          "html_url": null,
+          "icon_url": "https://asdfasdfwhatever",
+          "id": "PFCVPS0",
+          "key": "djkdfljlk",
+          "label": "MySpace",
+          "logo_url": "https://asdfhgasdkfjl",
+          "self": "https://api.pd-staging.com/extension_schemas/PFCVPS0",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "reopen",
+            "delegate"
+          ],
+          "summary": "MySpace",
+          "type": "extension_schema",
+          "url": "https://zxcvbnmzxcbvnm"
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {
+            "some": {
+              "more": "json"
+            }
+          },
+          "description": "So you can send your incidents to MySpace",
+          "features": [],
+          "guide_url": "https://zxcvzxcvbnm,",
+          "html_url": null,
+          "icon_url": "https://asdfasdfwhatever",
+          "id": "PC37OCA",
+          "key": "asdfasdfasdf",
+          "label": "MySpacesssss",
+          "logo_url": "https://asdfhgasdkfjl",
+          "self": "https://api.pd-staging.com/extension_schemas/PC37OCA",
+          "send_types": [
+            "supported ones"
+          ],
+          "summary": "MySpacesssss",
+          "type": "extension_schema",
+          "url": "https://zxcvbnmzxcbvnm"
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {
+            "password": {
+              "encrypted": true,
+              "label": "Nagios user password",
+              "type": "password"
+            },
+            "url": {
+              "label": "Root URL",
+              "placeholder": "https://company.com/nagios"
+            },
+            "username": {
+              "label": "Nagios user name"
+            }
+          },
+          "description": "Integrate PagerDuty with Nagios",
+          "features": [],
+          "guide_url": "https://www.pagerduty.com/docs/guides/nagios-integration-guide/",
+          "html_url": null,
+          "icon_url": "https://s3.amazonaws.com/pdpartner/Nagios_logo.png",
+          "id": "PSYNYCB",
+          "key": "nagios",
+          "label": "Nagios",
+          "logo_url": "https://s3.amazonaws.com/pdpartner/Nagios_logo.png",
+          "self": "https://api.pd-staging.com/extension_schemas/PSYNYCB",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign"
+          ],
+          "summary": "Nagios",
+          "type": "extension_schema",
+          "url": "https://owt.pd-staging.com/?oet=nagios"
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {
+            "snow_password": {
+              "encrypted": true,
+              "label": "ServiceNow Password",
+              "type": "password"
+            },
+            "snow_user": {
+              "label": "ServiceNow User ID"
+            },
+            "sync_options": {
+              "default": "sync_all",
+              "help_tip": "\"Sync All Incidents\" will sync all new incidents to your ServiceNow instance. \"Manual Sync\" allows you to choose which incidents you want to sync, by adding the option to \"Sync with ServiceNow\" on the incident details page.",
+              "label": "Sync Options",
+              "options": [
+                {
+                  "label": "Sync All Incidents",
+                  "value": "sync_all"
+                },
+                {
+                  "label": "Manually Sync Incidents",
+                  "value": "manual_sync"
+                }
+              ],
+              "type": "select"
+            },
+            "target": {
+              "label": "ServiceNow URL",
+              "placeholder": "https://..."
+            },
+            "task_type": {
+              "default": "incident",
+              "help_tip": "\"Incident\" will create Incidents in ServiceNow. \"Security Incident\" will generate a ServiceNow Security Incident",
+              "label": "Incident Type",
+              "options": [
+                {
+                  "label": "Incident",
+                  "value": "incident"
+                },
+                {
+                  "label": "Security Incident",
+                  "value": "sn_si_incident"
+                }
+              ],
+              "type": "select"
+            }
+          },
+          "description": "Prototype for PD - SN using OAuth based webhooks",
+          "features": [],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "",
+          "id": "P6MB86H",
+          "key": "pd_sn_oauth",
+          "label": "PagerDuty-ServiceNow-OAuth",
+          "logo_url": null,
+          "self": "https://api.pd-staging.com/extension_schemas/P6MB86H",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "reopen",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign",
+            "annotate"
+          ],
+          "summary": "PagerDuty-ServiceNow-OAuth",
+          "type": "extension_schema",
+          "url": ""
+        },
+        {
+          "addon": {
+            "html_url": null,
+            "id": "PJ2IWJU",
+            "self": "https://api.pd-staging.com/base_addons/PJ2IWJU",
+            "summary": "Salesforce",
+            "type": "addon_reference"
+          },
+          "authorizable": false,
+          "buttons": [],
+          "config": {},
+          "description": "",
+          "features": [],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "https://s3.amazonaws.com/pdpartner/extensions_portal/sales_force_icon_50x35.png",
+          "id": "PA9TMLX",
+          "key": "salesforce_ui",
+          "label": "Salesforce",
+          "logo_url": null,
+          "self": "https://api.pd-staging.com/extension_schemas/PA9TMLX",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "reopen",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign",
+            "annotate",
+            "custom"
+          ],
+          "summary": "Salesforce",
+          "type": "extension_schema",
+          "url": ""
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {
+            "client_id": {
+              "label": "Consumer Key"
+            },
+            "rest_resource_url": {
+              "label": "Salesforce RestResource URL",
+              "placeholder": "pagerdutyinc/pagerduty/webhook"
+            },
+            "sandbox": {
+              "label": "Use sandbox account",
+              "type": "checkbox"
+            },
+            "shared_key": {
+              "encrypted": true,
+              "label": "Salesforce Shared Key",
+              "type": "password"
+            },
+            "username": {
+              "label": "Username"
+            }
+          },
+          "description": "",
+          "features": [
+            "itsm_integrations"
+          ],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "https://s3.amazonaws.com/pdpartner/extensions_portal/sales_force_icon_50x35.png",
+          "id": "PM9Z7EB",
+          "key": "salesforce_oauth",
+          "label": "Salesforce v2 (OAuth flow)",
+          "logo_url": null,
+          "self": "https://api.pd-staging.com/extension_schemas/PM9Z7EB",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "reopen",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign",
+            "annotate",
+            "custom"
+          ],
+          "summary": "Salesforce v2 (OAuth flow)",
+          "type": "extension_schema",
+          "url": "https://api.oet.pd-staging.com/staging/oet?oet=salesforce_oauth"
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {
+            "sandbox": {
+              "label": "Use sandbox account",
+              "type": "checkbox"
+            },
+            "username": {
+              "label": "Username"
+            }
+          },
+          "description": "",
+          "features": [
+            "salesforce_v3"
+          ],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "https://s3.amazonaws.com/pdpartner/extensions_portal/sales_force_icon_50x35.png",
+          "id": "P3QQ7UU",
+          "key": "salesforce_v3",
+          "label": "Salesforce v3",
+          "logo_url": "https://s3.amazonaws.com/pdpartner/extensions_portal/sales_force_icon_100x70.png",
+          "self": "https://api.pd-staging.com/extension_schemas/P3QQ7UU",
+          "send_types": [
+            "trigger",
+            "acknowledge",
+            "resolve",
+            "delegate",
+            "escalate",
+            "unacknowledge",
+            "assign",
+            "annotate"
+          ],
+          "summary": "Salesforce v3",
+          "type": "extension_schema",
+          "url": "https://api.oet.pd-staging.com/staging/oet?oet=salesforce_v3"
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {},
+          "description": "Test 6: Attempting to tamper with timestamps to 2020",
+          "features": [],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "",
+          "id": "P4USDQC",
+          "key": "security_test_backdated_001",
+          "label": "Security Test - Backdated Timestamp",
+          "logo_url": null,
+          "self": "https://api.pd-staging.com/extension_schemas/P4USDQC",
+          "send_types": [],
+          "summary": "Security Test - Backdated Timestamp",
+          "type": "extension_schema",
+          "url": ""
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {},
+          "description": "Test 5: Attempting to change ID to 888888",
+          "features": [],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "",
+          "id": "P83DE32",
+          "key": "security_test_malicious_id_001",
+          "label": "Security Test - Malicious ID Attack",
+          "logo_url": null,
+          "self": "https://api.pd-staging.com/extension_schemas/P83DE32",
+          "send_types": [],
+          "summary": "Security Test - Malicious ID Attack",
+          "type": "extension_schema",
+          "url": ""
+        },
+        {
+          "addon": null,
+          "authorizable": false,
+          "buttons": [],
+          "config": {},
+          "description": "Updated description - normal flow test",
+          "features": [],
+          "guide_url": "",
+          "html_url": null,
+          "icon_url": "",
+          "id": "POD1EFS",
+          "key": "security_test_normal_001",
+          "label": "Security Test - Normal Create",
+          "logo_url": null,
+          "self": "https://api.pd-staging.com/extension_schemas/POD1EFS",
+          "send_types": [],
+          "summary": "Security Test - Normal Create",
+          "type": "extension_schema",
+          "url": ""
+        }
+      ],
+      "limit": 25,
+      "more": true,
+      "offset": 0,
+      "total": null
+    }
+  }
+}

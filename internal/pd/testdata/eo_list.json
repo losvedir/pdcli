@@ -1,0 +1,67 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/event_orchestrations"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "limit": 25,
+      "more": false,
+      "offset": 0,
+      "orchestrations": [
+        {
+          "created_at": "2024-12-10T19:20:30Z",
+          "created_by": {
+            "id": "P5I6IQI",
+            "self": "https://api.pd-staging.com/users/P5I6IQI",
+            "type": "user_reference"
+          },
+          "description": null,
+          "id": "eafbfb17-fcf0-4b85-a226-f04da4c907e0",
+          "name": "test orca",
+          "routes": 0,
+          "self": "https://api.pd-staging.com/event_orchestrations/eafbfb17-fcf0-4b85-a226-f04da4c907e0",
+          "team": {
+            "id": "P4MRW9J",
+            "self": "https://api.pd-staging.com/teams/P4MRW9J",
+            "summary": "Toe Teetalers",
+            "type": "team_reference"
+          },
+          "updated_at": "2024-12-10T19:21:21Z",
+          "updated_by": {
+            "id": "P5I6IQI",
+            "self": "https://api.pd-staging.com/users/P5I6IQI",
+            "type": "user_reference"
+          }
+        },
+        {
+          "created_at": "2022-11-16T18:18:52Z",
+          "created_by": {
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "type": "user_reference"
+          },
+          "description": "Not sure yet!",
+          "id": "a571006b-d614-4e12-bba5-ccb10c0b74e7",
+          "name": "Test Orchestration",
+          "routes": 1,
+          "self": "https://api.pd-staging.com/event_orchestrations/a571006b-d614-4e12-bba5-ccb10c0b74e7",
+          "team": {
+            "id": "P8YCWM9",
+            "self": "https://api.pd-staging.com/teams/P8YCWM9",
+            "summary": "Head Honchos",
+            "type": "team_reference"
+          },
+          "updated_at": "2024-12-10T16:26:13Z",
+          "updated_by": {
+            "id": "P7KB8V0",
+            "self": "https://api.pd-staging.com/users/P7KB8V0",
+            "type": "user_reference"
+          }
+        }
+      ],
+      "total": 2
+    }
+  }
+}

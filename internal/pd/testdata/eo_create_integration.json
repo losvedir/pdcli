@@ -1,0 +1,24 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/event_orchestrations/b7192c49-a9a0-4559-aac5-4a1d9bea6d37/integrations",
+    "body": {
+      "integration": {
+        "label": "pdcli test integration"
+      }
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "integration": {
+        "id": "621f1190-80e4-41d8-a4ec-dd50e23d7458",
+        "label": "pdcli test integration",
+        "parameters": {
+          "routing_key": "R0247R78M0ZDCATBN3WPHNXVN006QLS7",
+          "type": "global"
+        }
+      }
+    }
+  }
+}

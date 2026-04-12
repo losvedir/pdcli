@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/paused_incident_reports/alerts"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "paused_incident_reporting_alerts": {
+        "resolved_after_pause_alerts": [],
+        "since": "2025-10-11T11:02:16.312595Z",
+        "triggered_after_pause_alerts": [],
+        "until": "2026-04-12T01:56:52.312613Z"
+      }
+    }
+  }
+}

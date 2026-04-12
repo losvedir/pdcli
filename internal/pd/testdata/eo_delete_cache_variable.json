@@ -1,0 +1,9 @@
+{
+  "request": {
+    "method": "DELETE",
+    "path": "/event_orchestrations/b7192c49-a9a0-4559-aac5-4a1d9bea6d37/cache_variables/b88281c2-04e5-4a32-857b-2613b1280fff"
+  },
+  "response": {
+    "status": 204
+  }
+}

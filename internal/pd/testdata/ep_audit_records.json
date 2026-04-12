@@ -1,0 +1,122 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/escalation_policies/PQWZ4W2/audit/records"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "limit": 25,
+      "next_cursor": null,
+      "records": [
+        {
+          "action": "update",
+          "actors": [
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+              "id": "PGWQHXP",
+              "self": "https://api.pd-staging.com/users/PGWQHXP",
+              "summary": "Gabriel Durazo",
+              "type": "user_reference"
+            }
+          ],
+          "details": {
+            "fields": [
+              {
+                "before_value": "pdcli test policy",
+                "name": "name",
+                "value": "pdcli test policy (updated)"
+              },
+              {
+                "before_value": "Created by pdcli test suite",
+                "name": "description",
+                "value": "Updated by pdcli test suite"
+              },
+              {
+                "before_value": "1",
+                "name": "num_loops",
+                "value": "2"
+              }
+            ],
+            "resource": {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/escalation_policies/PQWZ4W2",
+              "id": "PQWZ4W2",
+              "self": "https://api.pd-staging.com/escalation_policies/PQWZ4W2",
+              "summary": "pdcli test policy (updated)",
+              "type": "escalation_policy_reference"
+            }
+          },
+          "execution_context": {
+            "request_id": "ee7769cc93598bdc7da7b27b7cb16dbe"
+          },
+          "execution_time": "2026-04-12T13:16:18.327Z",
+          "id": "aiuc2pI",
+          "method": {
+            "description": "pre-auth",
+            "truncated_token": "wohQ",
+            "type": "api_token"
+          },
+          "root_resource": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/escalation_policies/PQWZ4W2",
+            "id": "PQWZ4W2",
+            "self": "https://api.pd-staging.com/escalation_policies/PQWZ4W2",
+            "summary": "pdcli test policy (updated)",
+            "type": "escalation_policy_reference"
+          }
+        },
+        {
+          "action": "create",
+          "actors": [
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+              "id": "PGWQHXP",
+              "self": "https://api.pd-staging.com/users/PGWQHXP",
+              "summary": "Gabriel Durazo",
+              "type": "user_reference"
+            }
+          ],
+          "details": {
+            "fields": [
+              {
+                "name": "name",
+                "value": "pdcli test policy"
+              },
+              {
+                "name": "description",
+                "value": "Created by pdcli test suite"
+              },
+              {
+                "name": "num_loops",
+                "value": "1"
+              }
+            ],
+            "resource": {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/escalation_policies/PQWZ4W2",
+              "id": "PQWZ4W2",
+              "self": "https://api.pd-staging.com/escalation_policies/PQWZ4W2",
+              "summary": "pdcli test policy",
+              "type": "escalation_policy_reference"
+            }
+          },
+          "execution_context": {
+            "request_id": "b599a629b7394a73c1b48d78e5395160"
+          },
+          "execution_time": "2026-04-12T13:16:17.797Z",
+          "id": "hCFQKbc",
+          "method": {
+            "description": "pre-auth",
+            "truncated_token": "wohQ",
+            "type": "api_token"
+          },
+          "root_resource": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/escalation_policies/PQWZ4W2",
+            "id": "PQWZ4W2",
+            "self": "https://api.pd-staging.com/escalation_policies/PQWZ4W2",
+            "summary": "pdcli test policy",
+            "type": "escalation_policy_reference"
+          }
+        }
+      ]
+    }
+  }
+}

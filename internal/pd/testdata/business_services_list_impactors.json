@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/business_services/impactors",
+    "query": "ids[]=PGAW7MI"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "impactors": [],
+      "limit": 25,
+      "more": false
+    }
+  }
+}

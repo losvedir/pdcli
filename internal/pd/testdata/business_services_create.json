@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/business_services",
+    "body": {
+      "business_service": {
+        "description": "Created by pdcli test",
+        "name": "pdcli test business service",
+        "point_of_contact": "pdcli-test@example.com"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "business_service": {
+        "description": "Created by pdcli test",
+        "html_url": null,
+        "id": "PGAW7MI",
+        "name": "pdcli test business service",
+        "point_of_contact": "pdcli-test@example.com",
+        "self": "https://api.pagerduty.com/business_services/PGAW7MI",
+        "summary": "pdcli test business service",
+        "team": null,
+        "type": "business_service"
+      }
+    }
+  }
+}

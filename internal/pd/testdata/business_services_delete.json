@@ -1,0 +1,9 @@
+{
+  "request": {
+    "method": "DELETE",
+    "path": "/business_services/PGAW7MI"
+  },
+  "response": {
+    "status": 204
+  }
+}

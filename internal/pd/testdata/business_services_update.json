@@ -1,0 +1,28 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/business_services/PGAW7MI",
+    "body": {
+      "business_service": {
+        "description": "Updated by pdcli test",
+        "name": "pdcli test business service (updated)"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "business_service": {
+        "description": "Updated by pdcli test",
+        "html_url": null,
+        "id": "PGAW7MI",
+        "name": "pdcli test business service (updated)",
+        "point_of_contact": "pdcli-test@example.com",
+        "self": "https://api.pagerduty.com/business_services/PGAW7MI",
+        "summary": "pdcli test business service (updated)",
+        "team": null,
+        "type": "business_service"
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/extension_schemas/PVW3TPM"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "extension_schema": {
+        "addon": null,
+        "authorizable": false,
+        "buttons": [],
+        "config": {
+          "sync_options": {
+            "default": "sync_all",
+            "help_tip": "\"Sync All Incidents\" will sync all new incidents to your ServiceNow instance. \"Manual Sync\" allows you to choose which incidents you want to sync, by adding the option to \"Sync with ServiceNow\" on the incident details page.",
+            "label": "Sync Options",
+            "options": [
+              {
+                "label": "Sync All Incidents",
+                "value": "sync_all"
+              },
+              {
+                "label": "Manually Sync Incidents",
+                "value": "manual_sync"
+              }
+            ],
+            "type": "select"
+          },
+          "target": {
+            "label": "ServiceNow URL",
+            "placeholder": "https://..."
+          }
+        },
+        "description": "ServiceNow is a powerful platform-as-a-service, which offers advanced automation and process workflow for the enterprise environment. With this extension, you will be able to leverage ServiceNow’s workflow and ticketing capabilities with PagerDuty’s robust on-call scheduling, notifications and escalations.",
+        "features": [],
+        "guide_url": "",
+        "html_url": null,
+        "icon_url": "https://pdpartner.s3.amazonaws.com/servicenow/snow_new.png",
+        "id": "PVW3TPM",
+        "key": "servicenow_v35_selective_sync",
+        "label": "ServiceNow (v3.5)",
+        "logo_url": "https://s3.amazonaws.com/pdpartner/extensions/servicenow.png",
+        "self": "https://api.pd-staging.com/extension_schemas/PVW3TPM",
+        "send_types": [
+          "trigger",
+          "acknowledge",
+          "resolve",
+          "delegate",
+          "escalate",
+          "unacknowledge",
+          "assign",
+          "annotate"
+        ],
+        "summary": "ServiceNow (v3.5)",
+        "type": "extension_schema",
+        "url": "https://api.oet.pd-staging.com/staging/oet?oet=selective-sync"
+      }
+    }
+  }
+}

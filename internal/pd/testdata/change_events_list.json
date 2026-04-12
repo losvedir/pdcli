@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/change_events",
+    "query": "limit=5"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "change_events": [],
+      "limit": 5,
+      "more": false,
+      "offset": 0,
+      "total": null
+    }
+  }
+}

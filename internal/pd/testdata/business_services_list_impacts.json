@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/business_services/impacts"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "limit": 25,
+      "more": false,
+      "services": [
+        {
+          "id": "PGAW7MI",
+          "name": "pdcli test business service (updated)",
+          "status": "not_impacted",
+          "type": "business_service"
+        }
+      ]
+    }
+  }
+}

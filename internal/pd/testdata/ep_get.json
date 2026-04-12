@@ -1,0 +1,42 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/escalation_policies/PQWZ4W2"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "escalation_policy": {
+        "created_at": "2026-04-12T13:16:17Z",
+        "description": "Created by pdcli test suite",
+        "escalation_rules": [
+          {
+            "escalation_delay_in_minutes": 30,
+            "id": "PKLFQC0",
+            "targets": [
+              {
+                "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+                "id": "PGWQHXP",
+                "self": "https://api.pd-staging.com/users/PGWQHXP",
+                "summary": "Gabriel Durazo",
+                "type": "user_reference"
+              }
+            ]
+          }
+        ],
+        "html_url": "https://pdt-gaberduty.pd-staging.com/escalation_policies/PQWZ4W2",
+        "id": "PQWZ4W2",
+        "name": "pdcli test policy",
+        "num_loops": 0,
+        "on_call_handoff_notifications": "if_has_services",
+        "privilege": null,
+        "self": "https://api.pd-staging.com/escalation_policies/PQWZ4W2",
+        "services": [],
+        "summary": "pdcli test policy",
+        "teams": [],
+        "type": "escalation_policy",
+        "updated_at": "2026-04-12T13:16:17Z"
+      }
+    }
+  }
+}

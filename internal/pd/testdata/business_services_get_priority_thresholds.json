@@ -1,0 +1,12 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/business_services/priority_thresholds"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "global_threshold": null
+    }
+  }
+}
