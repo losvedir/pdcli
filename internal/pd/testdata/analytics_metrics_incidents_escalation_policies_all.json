@@ -1,0 +1,59 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/analytics/metrics/incidents/escalation_policies/all",
+    "body": {
+      "aggregate_unit": "month",
+      "filters": {
+        "created_at_end": "2025-04-01T00:00:00Z",
+        "created_at_start": "2025-03-01T00:00:00Z"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "aggregate_unit": "month",
+      "data": [
+        {
+          "distinct_responder_count": 3,
+          "mean_assignment_count": 1,
+          "mean_engaged_seconds": 200639,
+          "mean_engaged_user_count": 0,
+          "mean_seconds_to_engage": null,
+          "mean_seconds_to_first_ack": 144,
+          "mean_seconds_to_mobilize": null,
+          "mean_seconds_to_resolve": 2081415,
+          "mean_user_defined_engaged_seconds": 200639,
+          "range_start": "2025-03-01T00:00:00",
+          "total_business_hour_interruptions": 10,
+          "total_engaged_seconds": 9028734,
+          "total_escalation_count": 0,
+          "total_high_urgency_incidents": 22,
+          "total_incident_count": 22,
+          "total_incidents_acknowledged": 3,
+          "total_incidents_auto_resolved": null,
+          "total_incidents_escalated": 0,
+          "total_incidents_manual_escalated": 0,
+          "total_incidents_reassigned": 0,
+          "total_incidents_timeout_escalated": 0,
+          "total_interruptions": 61,
+          "total_low_urgency_incidents": 0,
+          "total_major_incidents": 0,
+          "total_notifications": 95,
+          "total_off_hour_interruptions": 25,
+          "total_sleep_hour_interruptions": 26,
+          "total_snoozed_seconds": 0,
+          "total_user_defined_engaged_seconds": 9028734
+        }
+      ],
+      "filters": {
+        "created_at_end": "2025-04-01T00:00:00Z",
+        "created_at_start": "2025-03-01T00:00:00Z"
+      },
+      "order": "desc",
+      "order_by": "range_start",
+      "time_zone": "Etc/UTC"
+    }
+  }
+}

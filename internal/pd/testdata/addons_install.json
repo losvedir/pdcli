@@ -1,0 +1,28 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/addons",
+    "body": {
+      "addon": {
+        "name": "Test Addon from pdcli",
+        "src": "https://example.com/status",
+        "type": "full_page_addon"
+      }
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "addon": {
+        "html_url": null,
+        "id": "PGAYKTQ",
+        "name": "Test Addon from pdcli",
+        "self": "https://api.pd-staging.com/addons/PGAYKTQ",
+        "services": [],
+        "src": "https://example.com/status",
+        "summary": "Test Addon from pdcli",
+        "type": "full_page_addon"
+      }
+    }
+  }
+}

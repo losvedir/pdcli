@@ -1,0 +1,36 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/analytics/raw/incidents/Q13N2RHCZ7R4LF/responses"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "incident_id": "Q13N2RHCZ7R4LF",
+      "limit": 100,
+      "order": "asc",
+      "order_by": "requested_at",
+      "responses": [
+        {
+          "requested_at": "2025-03-31T22:24:36",
+          "responded_at": null,
+          "responder_id": "PGWQHXP",
+          "responder_name": "Gabriel Durazo",
+          "responder_type": "assigned",
+          "response_status": "pending",
+          "time_to_respond_seconds": null
+        },
+        {
+          "requested_at": "2025-03-31T22:24:39",
+          "responded_at": null,
+          "responder_id": "P5I6IQI",
+          "responder_name": "Limited Fella",
+          "responder_type": "added_responder",
+          "response_status": "pending",
+          "time_to_respond_seconds": null
+        }
+      ],
+      "time_zone": "Etc/UTC"
+    }
+  }
+}

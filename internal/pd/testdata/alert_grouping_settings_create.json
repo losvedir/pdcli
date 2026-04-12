@@ -1,0 +1,56 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/alert_grouping_settings",
+    "body": {
+      "alert_grouping_setting": {
+        "config": {
+          "aggregate": "all",
+          "fields": [
+            "summary",
+            "component"
+          ],
+          "time_window": 900
+        },
+        "description": "Created by pdcli tests",
+        "name": "pdcli test grouping",
+        "services": [
+          {
+            "id": "PPVUD2L"
+          }
+        ],
+        "type": "content_based"
+      }
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "alert_grouping_setting": {
+        "config": {
+          "aggregate": "all",
+          "fields": [
+            "summary",
+            "component"
+          ],
+          "recommended_time_window": 300,
+          "time_window": 900
+        },
+        "created_at": "2026-04-11T18:28:09.299781",
+        "description": "Created by pdcli tests",
+        "html_url": "https://pdt-gaberduty.pagerduty.com/reduce-noise/P42OJ8Z/edit",
+        "id": "P42OJ8Z",
+        "name": "pdcli test grouping",
+        "self": "https://api.pagerduty.com/alert_grouping_settings/P42OJ8Z",
+        "services": [
+          {
+            "id": "PPVUD2L",
+            "name": "Alerts+Incidents"
+          }
+        ],
+        "type": "content_based",
+        "updated_at": "2026-04-11T18:28:09.299781"
+      }
+    }
+  }
+}

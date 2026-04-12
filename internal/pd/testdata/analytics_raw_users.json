@@ -1,0 +1,31 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/analytics/raw/users",
+    "body": {
+      "filters": {
+        "created_at_end": "2025-04-01T00:00:00Z",
+        "created_at_start": "2025-03-01T00:00:00Z"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [],
+      "ending_before": null,
+      "filters": {
+        "created_at_end": "2025-04-01T00:00:00Z",
+        "created_at_start": "2025-03-01T00:00:00Z"
+      },
+      "first": null,
+      "last": null,
+      "limit": 10,
+      "more": false,
+      "order": "asc",
+      "order_by": "name",
+      "starting_after": null,
+      "time_zone": "Etc/UTC"
+    }
+  }
+}

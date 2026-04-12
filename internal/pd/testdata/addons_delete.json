@@ -1,0 +1,9 @@
+{
+  "request": {
+    "method": "DELETE",
+    "path": "/addons/PGAYKTQ"
+  },
+  "response": {
+    "status": 204
+  }
+}

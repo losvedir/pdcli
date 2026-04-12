@@ -1,0 +1,96 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/analytics/metrics/incidents/teams",
+    "body": {
+      "aggregate_unit": "month",
+      "filters": {
+        "created_at_end": "2025-04-01T00:00:00Z",
+        "created_at_start": "2025-03-01T00:00:00Z"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "aggregate_unit": "month",
+      "data": [
+        {
+          "mean_assignment_count": 1,
+          "mean_engaged_seconds": 429940,
+          "mean_engaged_user_count": 0,
+          "mean_seconds_to_engage": null,
+          "mean_seconds_to_first_ack": 144,
+          "mean_seconds_to_mobilize": null,
+          "mean_seconds_to_resolve": 1506695,
+          "mean_user_defined_engaged_seconds": 429940,
+          "range_start": "2025-03-01T00:00:00",
+          "team_id": null,
+          "team_name": null,
+          "total_business_hour_interruptions": 7,
+          "total_down_time_minutes": 0,
+          "total_engaged_seconds": 9028734,
+          "total_escalation_count": 0,
+          "total_high_urgency_incidents": 21,
+          "total_incident_count": 21,
+          "total_incidents_acknowledged": 3,
+          "total_incidents_auto_resolved": 0,
+          "total_incidents_escalated": 0,
+          "total_incidents_manual_escalated": 0,
+          "total_incidents_reassigned": 0,
+          "total_incidents_timeout_escalated": 0,
+          "total_interruptions": 55,
+          "total_low_urgency_incidents": 0,
+          "total_major_incidents": 0,
+          "total_notifications": 85,
+          "total_off_hour_interruptions": 24,
+          "total_sleep_hour_interruptions": 24,
+          "total_snoozed_seconds": 0,
+          "total_user_defined_engaged_seconds": 9028734,
+          "up_time_pct": 100
+        },
+        {
+          "mean_assignment_count": 1,
+          "mean_engaged_seconds": 0,
+          "mean_engaged_user_count": 0,
+          "mean_seconds_to_engage": null,
+          "mean_seconds_to_first_ack": null,
+          "mean_seconds_to_mobilize": null,
+          "mean_seconds_to_resolve": 3980874,
+          "mean_user_defined_engaged_seconds": 0,
+          "range_start": "2025-03-01T00:00:00",
+          "team_id": "PD0DUT0",
+          "team_name": "Super Secret Team",
+          "total_business_hour_interruptions": 3,
+          "total_down_time_minutes": 0,
+          "total_engaged_seconds": 0,
+          "total_escalation_count": 0,
+          "total_high_urgency_incidents": 1,
+          "total_incident_count": 1,
+          "total_incidents_acknowledged": 0,
+          "total_incidents_auto_resolved": 0,
+          "total_incidents_escalated": 0,
+          "total_incidents_manual_escalated": 0,
+          "total_incidents_reassigned": 0,
+          "total_incidents_timeout_escalated": 0,
+          "total_interruptions": 6,
+          "total_low_urgency_incidents": 0,
+          "total_major_incidents": 0,
+          "total_notifications": 10,
+          "total_off_hour_interruptions": 1,
+          "total_sleep_hour_interruptions": 2,
+          "total_snoozed_seconds": 0,
+          "total_user_defined_engaged_seconds": 0,
+          "up_time_pct": 100
+        }
+      ],
+      "filters": {
+        "created_at_end": "2025-04-01T00:00:00Z",
+        "created_at_start": "2025-03-01T00:00:00Z"
+      },
+      "order": "desc",
+      "order_by": "total_incident_count",
+      "time_zone": "Etc/UTC"
+    }
+  }
+}

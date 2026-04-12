@@ -1,0 +1,49 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/analytics/metrics/responders/all",
+    "body": {
+      "filters": {
+        "date_range_end": "2025-04-01T00:00:00Z",
+        "date_range_start": "2025-03-01T00:00:00Z"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "mean_engaged_seconds": 1048711,
+          "mean_time_to_acknowledge_seconds": 25,
+          "mean_time_to_resolve_seconds": 2082605,
+          "total_business_hour_interruptions": 10,
+          "total_engaged_seconds": 9028734,
+          "total_incident_count": 22,
+          "total_incidents_acknowledged": 3,
+          "total_incidents_manual_escalated_from": 0,
+          "total_incidents_manual_escalated_to": 0,
+          "total_incidents_reassigned_from": 0,
+          "total_incidents_reassigned_to": 0,
+          "total_incidents_timeout_escalated_from": 0,
+          "total_incidents_timeout_escalated_to": 0,
+          "total_interruptions": 61,
+          "total_notifications": 95,
+          "total_off_hour_interruptions": 25,
+          "total_seconds_on_call": 5356800,
+          "total_seconds_on_call_level_1": 5356800,
+          "total_seconds_on_call_level_2_plus": 0,
+          "total_sleep_hour_interruptions": 26
+        }
+      ],
+      "exclude_time_on_call": false,
+      "filters": {
+        "date_range_end": "2025-04-01T00:00:00Z",
+        "date_range_start": "2025-03-01T00:00:00Z"
+      },
+      "order": "asc",
+      "order_by": "responder_id",
+      "time_zone": "Etc/UTC"
+    }
+  }
+}

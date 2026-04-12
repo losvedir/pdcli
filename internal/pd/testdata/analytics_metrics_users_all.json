@@ -1,0 +1,35 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/analytics/metrics/users/all",
+    "body": {
+      "filters": {
+        "created_at_end": "2025-04-01T00:00:00Z",
+        "created_at_start": "2025-03-01T00:00:00Z"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "total_downloaded_mobile_app_count": 0,
+          "total_downloaded_mobile_app_percentage": 0,
+          "total_on_escalation_policy_count": 0,
+          "total_on_escalation_policy_percentage": 0,
+          "total_signed_up_count": 0,
+          "total_signed_up_percentage": 0,
+          "total_user_count": 0,
+          "total_with_notification_methods_count": 0,
+          "total_with_notification_methods_percentage": 0
+        }
+      ],
+      "filters": {
+        "created_at_end": "2025-04-01T00:00:00Z",
+        "created_at_start": "2025-03-01T00:00:00Z"
+      },
+      "time_zone": "Etc/UTC"
+    }
+  }
+}

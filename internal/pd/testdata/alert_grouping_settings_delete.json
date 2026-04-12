@@ -1,0 +1,9 @@
+{
+  "request": {
+    "method": "DELETE",
+    "path": "/alert_grouping_settings/P42OJ8Z"
+  },
+  "response": {
+    "status": 204
+  }
+}

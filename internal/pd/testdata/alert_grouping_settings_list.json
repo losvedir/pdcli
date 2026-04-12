@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/alert_grouping_settings"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "after": null,
+      "alert_grouping_settings": [],
+      "before": null,
+      "limit": 25,
+      "total": null
+    }
+  }
+}

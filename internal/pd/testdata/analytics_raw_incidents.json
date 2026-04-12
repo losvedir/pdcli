@@ -1,0 +1,362 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/analytics/raw/incidents",
+    "body": {
+      "filters": {
+        "created_at_end": "2025-04-01T00:00:00Z",
+        "created_at_start": "2025-03-01T00:00:00Z"
+      },
+      "limit": 5
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "columns": null,
+      "data": [
+        {
+          "acknowledged_user_ids": [],
+          "acknowledged_user_names": [],
+          "acknowledgement_count": 0,
+          "active_user_count": 1,
+          "assigned_user_ids": [
+            "PGWQHXP"
+          ],
+          "assigned_user_names": [
+            "Gabriel Durazo"
+          ],
+          "assignment_count": 1,
+          "auto_resolved": false,
+          "business_hour_interruptions": 0,
+          "created_at": "2025-03-31T22:24:36",
+          "description": "Created via Account API Key w/ From Header",
+          "engaged_seconds": 0,
+          "engaged_user_count": 0,
+          "escalation_count": 0,
+          "escalation_policy_id": "PIU0G7U",
+          "escalation_policy_name": "Alerts+Incidents-ep",
+          "id": "Q13N2RHCZ7R4LF",
+          "incident_id": "Q13N2RHCZ7R4LF",
+          "incident_number": 95,
+          "incident_type_id": null,
+          "incident_type_name": "incident_default",
+          "joined_user_ids": [
+            "PGWQHXP"
+          ],
+          "joined_user_names": [
+            "Gabriel Durazo"
+          ],
+          "major": false,
+          "major_incident": false,
+          "manual_escalation_count": 0,
+          "off_hour_interruptions": 0,
+          "pd_advance_used": false,
+          "priority_id": null,
+          "priority_name": null,
+          "priority_order": null,
+          "reassignment_count": 0,
+          "resolved_at": "2025-05-05T17:45:35",
+          "resolved_by_user_id": "PGWQHXP",
+          "resolved_by_user_name": "Gabriel Durazo",
+          "seconds_to_engage": null,
+          "seconds_to_first_ack": null,
+          "seconds_to_mobilize": null,
+          "seconds_to_resolve": 3007259,
+          "service_id": "PPVUD2L",
+          "service_name": "Alerts+Incidents",
+          "sleep_hour_interruptions": 3,
+          "snoozed_seconds": 0,
+          "status": "resolved",
+          "team_id": null,
+          "team_name": null,
+          "timeout_escalation_count": 0,
+          "total_interruptions": 3,
+          "total_notifications": 6,
+          "updated_at": "2026-04-08T20:11:35",
+          "urgency": "high",
+          "user_defined_effort_seconds": null
+        },
+        {
+          "acknowledged_user_ids": [],
+          "acknowledged_user_names": [],
+          "acknowledgement_count": 0,
+          "active_user_count": 1,
+          "assigned_user_ids": [
+            "PGWQHXP"
+          ],
+          "assigned_user_names": [
+            "Gabriel Durazo"
+          ],
+          "assignment_count": 1,
+          "auto_resolved": false,
+          "business_hour_interruptions": 0,
+          "created_at": "2025-03-31T22:23:10",
+          "description": "Created via Classic OAuth user token",
+          "engaged_seconds": 0,
+          "engaged_user_count": 0,
+          "escalation_count": 0,
+          "escalation_policy_id": "PIU0G7U",
+          "escalation_policy_name": "Alerts+Incidents-ep",
+          "id": "Q2H0K2VM07FPX7",
+          "incident_id": "Q2H0K2VM07FPX7",
+          "incident_number": 94,
+          "incident_type_id": null,
+          "incident_type_name": "incident_default",
+          "joined_user_ids": [
+            "PGWQHXP"
+          ],
+          "joined_user_names": [
+            "Gabriel Durazo"
+          ],
+          "major": false,
+          "major_incident": false,
+          "manual_escalation_count": 0,
+          "off_hour_interruptions": 0,
+          "pd_advance_used": false,
+          "priority_id": null,
+          "priority_name": null,
+          "priority_order": null,
+          "reassignment_count": 0,
+          "resolved_at": "2025-05-05T17:45:35",
+          "resolved_by_user_id": "PGWQHXP",
+          "resolved_by_user_name": "Gabriel Durazo",
+          "seconds_to_engage": null,
+          "seconds_to_first_ack": null,
+          "seconds_to_mobilize": null,
+          "seconds_to_resolve": 3007345,
+          "service_id": "PPVUD2L",
+          "service_name": "Alerts+Incidents",
+          "sleep_hour_interruptions": 3,
+          "snoozed_seconds": 0,
+          "status": "resolved",
+          "team_id": null,
+          "team_name": null,
+          "timeout_escalation_count": 0,
+          "total_interruptions": 3,
+          "total_notifications": 4,
+          "updated_at": "2026-04-08T20:11:35",
+          "urgency": "high",
+          "user_defined_effort_seconds": null
+        },
+        {
+          "acknowledged_user_ids": [
+            "P7KB8V0"
+          ],
+          "acknowledged_user_names": [
+            "Gabe The Babe"
+          ],
+          "acknowledgement_count": 1,
+          "active_user_count": 2,
+          "assigned_user_ids": [
+            "PGWQHXP",
+            "P7KB8V0"
+          ],
+          "assigned_user_names": [
+            "Gabriel Durazo",
+            "Gabe The Babe"
+          ],
+          "assignment_count": 2,
+          "auto_resolved": false,
+          "business_hour_interruptions": 0,
+          "created_at": "2025-03-31T21:49:09",
+          "description": "Created via Classic OAuth user token",
+          "engaged_seconds": 3009324,
+          "engaged_user_count": 1,
+          "escalation_count": 0,
+          "escalation_policy_id": "PIU0G7U",
+          "escalation_policy_name": "Alerts+Incidents-ep",
+          "id": "Q3CPUOUB3UHI9I",
+          "incident_id": "Q3CPUOUB3UHI9I",
+          "incident_number": 93,
+          "incident_type_id": null,
+          "incident_type_name": "incident_default",
+          "joined_user_ids": [
+            "PGWQHXP",
+            "P7KB8V0"
+          ],
+          "joined_user_names": [
+            "Gabriel Durazo",
+            "Gabe The Babe"
+          ],
+          "major": false,
+          "major_incident": false,
+          "manual_escalation_count": 0,
+          "off_hour_interruptions": 1,
+          "pd_advance_used": false,
+          "priority_id": null,
+          "priority_name": null,
+          "priority_order": null,
+          "reassignment_count": 0,
+          "resolved_at": "2025-05-05T17:45:35",
+          "resolved_by_user_id": "PGWQHXP",
+          "resolved_by_user_name": "Gabriel Durazo",
+          "seconds_to_engage": null,
+          "seconds_to_first_ack": 62,
+          "seconds_to_mobilize": null,
+          "seconds_to_resolve": 3009386,
+          "service_id": "PPVUD2L",
+          "service_name": "Alerts+Incidents",
+          "sleep_hour_interruptions": 0,
+          "snoozed_seconds": 0,
+          "status": "resolved",
+          "team_id": null,
+          "team_name": null,
+          "timeout_escalation_count": 0,
+          "total_interruptions": 1,
+          "total_notifications": 2,
+          "updated_at": "2026-04-08T20:11:35",
+          "urgency": "high",
+          "user_defined_effort_seconds": null
+        },
+        {
+          "acknowledged_user_ids": [
+            "P7KB8V0"
+          ],
+          "acknowledged_user_names": [
+            "Gabe The Babe"
+          ],
+          "acknowledgement_count": 1,
+          "active_user_count": 2,
+          "assigned_user_ids": [
+            "PGWQHXP",
+            "P7KB8V0"
+          ],
+          "assigned_user_names": [
+            "Gabriel Durazo",
+            "Gabe The Babe"
+          ],
+          "assignment_count": 2,
+          "auto_resolved": false,
+          "business_hour_interruptions": 0,
+          "created_at": "2025-03-31T21:45:23",
+          "description": "Created via Scoped OAuth user token",
+          "engaged_seconds": 3009292,
+          "engaged_user_count": 1,
+          "escalation_count": 0,
+          "escalation_policy_id": "PIU0G7U",
+          "escalation_policy_name": "Alerts+Incidents-ep",
+          "id": "Q291URFM2XGUK0",
+          "incident_id": "Q291URFM2XGUK0",
+          "incident_number": 92,
+          "incident_type_id": null,
+          "incident_type_name": "incident_default",
+          "joined_user_ids": [
+            "PGWQHXP",
+            "P7KB8V0"
+          ],
+          "joined_user_names": [
+            "Gabriel Durazo",
+            "Gabe The Babe"
+          ],
+          "major": false,
+          "major_incident": false,
+          "manual_escalation_count": 0,
+          "off_hour_interruptions": 2,
+          "pd_advance_used": false,
+          "priority_id": null,
+          "priority_name": null,
+          "priority_order": null,
+          "reassignment_count": 0,
+          "resolved_at": "2025-05-05T17:45:35",
+          "resolved_by_user_id": "PGWQHXP",
+          "resolved_by_user_name": "Gabriel Durazo",
+          "seconds_to_engage": null,
+          "seconds_to_first_ack": 320,
+          "seconds_to_mobilize": null,
+          "seconds_to_resolve": 3009612,
+          "service_id": "PPVUD2L",
+          "service_name": "Alerts+Incidents",
+          "sleep_hour_interruptions": 0,
+          "snoozed_seconds": 0,
+          "status": "resolved",
+          "team_id": null,
+          "team_name": null,
+          "timeout_escalation_count": 0,
+          "total_interruptions": 2,
+          "total_notifications": 4,
+          "updated_at": "2026-04-08T20:11:35",
+          "urgency": "high",
+          "user_defined_effort_seconds": null
+        },
+        {
+          "acknowledged_user_ids": [],
+          "acknowledged_user_names": [],
+          "acknowledgement_count": 0,
+          "active_user_count": 1,
+          "assigned_user_ids": [
+            "PGWQHXP"
+          ],
+          "assigned_user_names": [
+            "Gabriel Durazo"
+          ],
+          "assignment_count": 1,
+          "auto_resolved": false,
+          "business_hour_interruptions": 0,
+          "created_at": "2025-03-31T21:42:14",
+          "description": "Created via Account API Key",
+          "engaged_seconds": 0,
+          "engaged_user_count": 0,
+          "escalation_count": 0,
+          "escalation_policy_id": "PIU0G7U",
+          "escalation_policy_name": "Alerts+Incidents-ep",
+          "id": "Q3NBFYG4CQHGB9",
+          "incident_id": "Q3NBFYG4CQHGB9",
+          "incident_number": 91,
+          "incident_type_id": null,
+          "incident_type_name": "incident_default",
+          "joined_user_ids": [
+            "PGWQHXP"
+          ],
+          "joined_user_names": [
+            "Gabriel Durazo"
+          ],
+          "major": false,
+          "major_incident": false,
+          "manual_escalation_count": 0,
+          "off_hour_interruptions": 3,
+          "pd_advance_used": false,
+          "priority_id": null,
+          "priority_name": null,
+          "priority_order": null,
+          "reassignment_count": 0,
+          "resolved_at": "2025-05-05T17:45:35",
+          "resolved_by_user_id": "PGWQHXP",
+          "resolved_by_user_name": "Gabriel Durazo",
+          "seconds_to_engage": null,
+          "seconds_to_first_ack": null,
+          "seconds_to_mobilize": null,
+          "seconds_to_resolve": 3009801,
+          "service_id": "PPVUD2L",
+          "service_name": "Alerts+Incidents",
+          "sleep_hour_interruptions": 2,
+          "snoozed_seconds": 0,
+          "status": "resolved",
+          "team_id": null,
+          "team_name": null,
+          "timeout_escalation_count": 0,
+          "total_interruptions": 5,
+          "total_notifications": 6,
+          "updated_at": "2026-04-08T20:11:35",
+          "urgency": "high",
+          "user_defined_effort_seconds": null
+        }
+      ],
+      "ending_before": null,
+      "filters": {
+        "created_at_end": "2025-04-01T00:00:00Z",
+        "created_at_start": "2025-03-01T00:00:00Z"
+      },
+      "first": "eyJpZCI6IlExM04yUkhDWjdSNExGIiwidmFsdWUiOiIyMDI1LTAzLTMxVDIyOjI0OjM2Iiwib3JkZXJfYnkiOiJjcmVhdGVkX2F0In0=",
+      "include": null,
+      "include_priority_color": false,
+      "last": "eyJpZCI6IlEzTkJGWUc0Q1FIR0I5IiwidmFsdWUiOiIyMDI1LTAzLTMxVDIxOjQyOjE0Iiwib3JkZXJfYnkiOiJjcmVhdGVkX2F0In0=",
+      "limit": 5,
+      "more": true,
+      "order": "desc",
+      "order_by": "created_at",
+      "starting_after": null,
+      "time_zone": "Etc/UTC"
+    }
+  }
+}

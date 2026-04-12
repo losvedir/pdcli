@@ -1,0 +1,28 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/addons/PGAYKTQ",
+    "body": {
+      "addon": {
+        "name": "Updated Addon Name",
+        "src": "https://example.com/updated",
+        "type": "full_page_addon"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "addon": {
+        "html_url": null,
+        "id": "PGAYKTQ",
+        "name": "Updated Addon Name",
+        "self": "https://api.pd-staging.com/addons/PGAYKTQ",
+        "services": [],
+        "src": "https://example.com/updated",
+        "summary": "Updated Addon Name",
+        "type": "full_page_addon"
+      }
+    }
+  }
+}

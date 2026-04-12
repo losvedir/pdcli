@@ -1,0 +1,91 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/incidents/Q00ON8715W9M18",
+    "body": {
+      "incident": {
+        "status": "resolved",
+        "type": "incident_reference"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "incident": {
+        "acknowledgements": [],
+        "alert_counts": {
+          "all": 0,
+          "resolved": 0,
+          "triggered": 0
+        },
+        "alert_grouping": null,
+        "assigned_via": "escalation_policy",
+        "assignments": [],
+        "basic_alert_grouping": null,
+        "created_at": "2026-04-10T16:09:16Z",
+        "description": "Test incident from pdcli",
+        "escalation_policy": {
+          "html_url": "https://pdt-gaberduty.pd-staging.com/escalation_policies/PIU0G7U",
+          "id": "PIU0G7U",
+          "self": "https://api.pd-staging.com/escalation_policies/PIU0G7U",
+          "summary": "Alerts+Incidents-ep",
+          "type": "escalation_policy_reference"
+        },
+        "first_trigger_log_entry": {
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18/log_entries/RRN3VKZJ6PD8OM0EZ7VUD5C7ZK",
+          "id": "RRN3VKZJ6PD8OM0EZ7VUD5C7ZK",
+          "self": "https://api.pd-staging.com/log_entries/RRN3VKZJ6PD8OM0EZ7VUD5C7ZK",
+          "summary": "Triggered through the website.",
+          "type": "trigger_log_entry_reference"
+        },
+        "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+        "id": "Q00ON8715W9M18",
+        "impacted_services": [
+          {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          }
+        ],
+        "incident_key": "0ee3364515d7431d81c5019c953e7814",
+        "incident_number": 108,
+        "incident_type": {
+          "name": "incident_default"
+        },
+        "incidents_responders": [],
+        "is_mergeable": true,
+        "last_status_change_at": "2026-04-10T16:09:16Z",
+        "last_status_change_by": {
+          "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+          "id": "PGWQHXP",
+          "self": "https://api.pd-staging.com/users/PGWQHXP",
+          "summary": "Gabriel Durazo",
+          "type": "user_reference"
+        },
+        "pending_actions": [],
+        "resolve_reason": null,
+        "resolved_at": "2026-04-10T16:09:16Z",
+        "responder_requests": [],
+        "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+        "service": {
+          "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+          "id": "PPVUD2L",
+          "self": "https://api.pd-staging.com/services/PPVUD2L",
+          "summary": "Alerts+Incidents",
+          "type": "service_reference"
+        },
+        "status": "resolved",
+        "subscriber_requests": [],
+        "summary": "[#108] Test incident from pdcli",
+        "teams": [],
+        "title": "Test incident from pdcli",
+        "type": "incident",
+        "updated_at": "2026-04-10T16:09:16Z",
+        "urgency": "high"
+      }
+    }
+  }
+}

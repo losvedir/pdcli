@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/addons"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "addons": [
+        {
+          "html_url": null,
+          "id": "PP17TBV",
+          "name": "Test Add-on",
+          "self": "https://api.pd-staging.com/addons/PP17TBV",
+          "services": [],
+          "src": "https://example.com",
+          "summary": "Test Add-on",
+          "type": "full_page_addon"
+        }
+      ],
+      "limit": 25,
+      "more": false,
+      "offset": 0,
+      "total": null
+    }
+  }
+}
