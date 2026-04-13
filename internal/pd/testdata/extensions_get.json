@@ -1,0 +1,44 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/extensions/PX6IKAV"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "extension": {
+        "config": {
+          "headers": [
+            {
+              "name": "Authorization",
+              "value": "--redacted--"
+            }
+          ]
+        },
+        "endpoint_url": "https://example.com/receive_a_pagerduty_webhook",
+        "extension_objects": [
+          {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          }
+        ],
+        "extension_schema": {
+          "html_url": null,
+          "id": "PVW3TPM",
+          "self": "https://api.pd-staging.com/extension_schemas/PVW3TPM",
+          "summary": "ServiceNow (v3.5)",
+          "type": "extension_schema_reference"
+        },
+        "html_url": null,
+        "id": "PX6IKAV",
+        "name": "pdcli test extension",
+        "self": "https://api.pd-staging.com/webhooks/PX6IKAV",
+        "summary": "pdcli test extension",
+        "type": "webhook"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "request": {
+    "method": "DELETE",
+    "path": "/extensions/PX6IKAV"
+  },
+  "response": {
+    "status": 204
+  }
+}
