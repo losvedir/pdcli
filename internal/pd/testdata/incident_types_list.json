@@ -1,0 +1,52 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/incidents/types"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "incident_types": [
+        {
+          "created_at": "2023-09-05T15:15:15Z",
+          "description": null,
+          "display_name": "Base Incident",
+          "enabled": true,
+          "id": "P12JJ3S",
+          "name": "incident_default",
+          "parent": null,
+          "type": "incident_type",
+          "updated_at": "2026-04-18T18:35:45Z"
+        },
+        {
+          "created_at": "2024-12-20T23:06:35Z",
+          "description": "An incident causing significant impact to customers or internal systems.",
+          "display_name": "Major Incident",
+          "enabled": true,
+          "id": "PTHCEJE",
+          "name": "major_default",
+          "parent": {
+            "id": "P12JJ3S",
+            "type": "incident_type_reference"
+          },
+          "type": "incident_type",
+          "updated_at": "2026-04-18T18:35:45Z"
+        },
+        {
+          "created_at": "2025-04-24T19:26:12Z",
+          "description": "An incident caused by a potential security threat that requires specialized investigation and response.",
+          "display_name": "Security Incident",
+          "enabled": true,
+          "id": "PLXKQKR",
+          "name": "security_default",
+          "parent": {
+            "id": "P12JJ3S",
+            "type": "incident_type_reference"
+          },
+          "type": "incident_type",
+          "updated_at": "2026-04-18T18:35:45Z"
+        }
+      ]
+    }
+  }
+}

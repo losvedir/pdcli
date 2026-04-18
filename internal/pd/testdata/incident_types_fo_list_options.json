@@ -1,0 +1,33 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/incidents/types/P3G6YXF/custom_fields/PHJ2JGB/field_options"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "field_options": [
+        {
+          "created_at": "2026-04-18T18:54:02Z",
+          "data": {
+            "data_type": "string",
+            "value": "us-east"
+          },
+          "id": "POYVVF4",
+          "type": "field_option",
+          "updated_at": "2026-04-18T18:54:02Z"
+        },
+        {
+          "created_at": "2026-04-18T18:54:02Z",
+          "data": {
+            "data_type": "string",
+            "value": "production"
+          },
+          "id": "P7M7V2E",
+          "type": "field_option",
+          "updated_at": "2026-04-18T18:54:02Z"
+        }
+      ]
+    }
+  }
+}
