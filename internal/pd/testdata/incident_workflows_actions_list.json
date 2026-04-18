@@ -1,0 +1,968 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/incident_workflows/actions"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "actions": [
+        {
+          "action_type": "action",
+          "created_at": "2023-01-09T09:21:47.338+00:00",
+          "created_by_user_id": "PK15CMJ",
+          "description": "Creates a Jira issue in the Jira Cloud instance. \\br Does not require Jira integration. Warning: Will not be linked to incident.",
+          "domain_name": "m3demo.pd-staging.com",
+          "function_name": "create-jira-issue-standalone",
+          "id": "m3demo.pd-staging.com:incident-workflows:create-jira-issue-standalone:1",
+          "inputs": [
+            {
+              "advanced": false,
+              "description": "The associated email",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Email",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "The URL for the connection",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "URL",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "The JIRA project key where we want to create the issue in",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "JIRA project key",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.id}}",
+              "description": "ID of the incident to be edited",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Incident ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.title}}",
+              "description": "Title of the incident to be edited",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Incident Title",
+              "type": "text"
+            }
+          ],
+          "metadata": "{\"entitlementUrl\":\"https://www.pagerduty.com/pricing/incident-management/\",\"entitlementDescription\":\"This functionality is available to customers on the Business and Enterprise plans for Incident Management.\",\"entitlementDisplayName\":\"The Business and Enterprise plans for Incident Management\",\"entitlementCallToActionText\":\"Learn More\"}",
+          "name": "Create a standalone Jira issue",
+          "outputs": [],
+          "package_name": "incident-workflows",
+          "search_keywords": [
+            "jira"
+          ],
+          "self": "https://api.pd-staging.com/incident_workflows/actions/m3demo.pd-staging.com:incident-workflows:create-jira-issue-standalone:1",
+          "tags": [
+            "jira"
+          ],
+          "type": "action",
+          "version": 1
+        },
+        {
+          "action_type": "action",
+          "created_at": "2023-01-09T10:01:10.914+00:00",
+          "created_by_user_id": "PK15CMJ",
+          "description": "Creates a Jira issue in the Jira Cloud instance. \\br Does not require Jira integration. Warning: Will not be linked to incident.",
+          "domain_name": "m3demo.pd-staging.com",
+          "function_name": "create-jira-issue-standalone",
+          "id": "m3demo.pd-staging.com:incident-workflows:create-jira-issue-standalone:2",
+          "inputs": [
+            {
+              "advanced": false,
+              "connection_type_id": "pagerduty.com:incident-workflows:create-jira-issue-standalone-connection:1",
+              "description": "The JIRA Connection",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Connection Input",
+              "type": "connection"
+            },
+            {
+              "advanced": false,
+              "description": "The JIRA project key where we want to create the issue in",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "JIRA project key",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.id}}",
+              "description": "ID of the incident to be edited",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Incident ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.title}}",
+              "description": "Title of the incident to be edited",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Incident Title",
+              "type": "text"
+            }
+          ],
+          "metadata": "{\"entitlementUrl\":\"https://www.pagerduty.com/pricing/incident-management/\",\"entitlementDescription\":\"This functionality is available to customers on the Business and Enterprise plans for Incident Management.\",\"entitlementDisplayName\":\"The Business and Enterprise plans for Incident Management\",\"entitlementCallToActionText\":\"Learn More\"}",
+          "name": "Create a standalone Jira issue",
+          "outputs": [],
+          "package_name": "incident-workflows",
+          "search_keywords": [
+            "jira"
+          ],
+          "self": "https://api.pd-staging.com/incident_workflows/actions/m3demo.pd-staging.com:incident-workflows:create-jira-issue-standalone:2",
+          "tags": [
+            "jira"
+          ],
+          "type": "action",
+          "version": 2
+        },
+        {
+          "action_type": "action",
+          "created_at": "2023-01-09T10:32:50.131+00:00",
+          "created_by_user_id": "PK15CMJ",
+          "description": "Creates a Jira issue in the Jira Cloud instance. \u003c/br\u003e Does not require Jira integration. Warning: Will not be linked to incident.",
+          "domain_name": "m3demo.pd-staging.com",
+          "function_name": "create-jira-issue-standalone",
+          "id": "m3demo.pd-staging.com:incident-workflows:create-jira-issue-standalone:3",
+          "inputs": [
+            {
+              "advanced": false,
+              "description": "The JIRA user authentication email associated with the API token",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Email",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "The JIRA base url",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Base Url",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "The JIRA API token",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "API Token",
+              "type": "password"
+            },
+            {
+              "advanced": false,
+              "description": "The JIRA project key where we want to create the issue in",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "JIRA project key",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "Task",
+              "description": "Specifies the JIRA issue type to be used when creating new issue",
+              "is_hidden": false,
+              "is_required": false,
+              "metadata": "",
+              "name": "JIRA Issue Type",
+              "type": "singleChoice"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.id}}",
+              "description": "ID of the incident to be edited",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Incident ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.title}}",
+              "description": "Title of the incident to be edited",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Incident Title",
+              "type": "text"
+            }
+          ],
+          "metadata": "{\"entitlementUrl\":\"https://www.pagerduty.com/pricing/incident-management/\",\"entitlementDescription\":\"This functionality is available to customers on the Business and Enterprise plans for Incident Management.\",\"entitlementDisplayName\":\"The Business and Enterprise plans for Incident Management\",\"entitlementCallToActionText\":\"Learn More\"}",
+          "name": "Create a standalone Jira issue",
+          "outputs": [],
+          "package_name": "incident-workflows",
+          "search_keywords": [
+            "jira"
+          ],
+          "self": "https://api.pd-staging.com/incident_workflows/actions/m3demo.pd-staging.com:incident-workflows:create-jira-issue-standalone:3",
+          "tags": [
+            "jira"
+          ],
+          "type": "action",
+          "version": 3
+        },
+        {
+          "action_type": "action",
+          "created_at": "2023-01-06T12:02:54.075+00:00",
+          "created_by_user_id": "PK15CMJ",
+          "description": "Creates a Jira issue in the Jira Cloud instance configured in the integration",
+          "domain_name": "m3demo.pd-staging.com",
+          "function_name": "create-jira-issue",
+          "id": "m3demo.pd-staging.com:incident-workflows:create-jira-issue:1",
+          "inputs": [
+            {
+              "advanced": false,
+              "default_value": "{{incident.id}}",
+              "description": "ID of the incident to be edited",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Incident ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.assignee}}",
+              "description": "ID of the user who is assigned to the incident. If multiple users are assigned, the ID of the first user will be used.",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Assigned User ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.account_id}}",
+              "description": "ID of the account this workflow is in",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Account ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.service.id}}",
+              "description": "ID of the service this workflow was triggered from",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Service ID",
+              "type": "text"
+            }
+          ],
+          "metadata": "{\"entitlementUrl\":\"https://www.pagerduty.com/pricing/incident-management/\",\"entitlementDescription\":\"This functionality is available to customers on the Business and Enterprise plans for Incident Management.\",\"entitlementDisplayName\":\"The Business and Enterprise plans for Incident Management\",\"entitlementCallToActionText\":\"Learn More\"}",
+          "name": "Create a Jira issue",
+          "outputs": [],
+          "package_name": "incident-workflows",
+          "search_keywords": [
+            "jira"
+          ],
+          "self": "https://api.pd-staging.com/incident_workflows/actions/m3demo.pd-staging.com:incident-workflows:create-jira-issue:1",
+          "tags": [
+            "jira"
+          ],
+          "type": "action",
+          "version": 1
+        },
+        {
+          "action_type": "action",
+          "created_at": "2023-03-03T18:58:06.621+00:00",
+          "created_by_user_id": "PK15CMJ",
+          "description": "S",
+          "domain_name": "m3demo.pd-staging.com",
+          "function_name": "send-message",
+          "id": "m3demo.pd-staging.com:messaging:send-message:1",
+          "inputs": [
+            {
+              "advanced": false,
+              "description": "The address to send the message to.",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "To Address",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "The body of the email, as HTML.",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Message Body",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "What type of message to send.",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Channel Type",
+              "type": "singleChoice"
+            },
+            {
+              "advanced": false,
+              "description": "Optionally specify the subject line for channels that support it.",
+              "is_hidden": false,
+              "is_required": false,
+              "metadata": "",
+              "name": "Subject",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.assignee}}",
+              "description": "ID of the user who is assigned to the incident. If multiple users are assigned, the ID of the first user will be used.",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "User ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.account_id}}",
+              "description": "ID of the account this workflow is in",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Account ID",
+              "type": "text"
+            }
+          ],
+          "metadata": "{\"entitlementUrl\":\"https://www.pagerduty.com/pricing/incident-management/\",\"entitlementDescription\":\"This functionality is available to customers on the Business and Enterprise plans for Incident Management.\",\"entitlementDisplayName\":\"The Business and Enterprise plans for Incident Management\",\"entitlementCallToActionText\":\"Learn More\"}",
+          "name": "Messaging: Send Message",
+          "outputs": [
+            {
+              "description": "The result of the request",
+              "name": "Result",
+              "type": "text"
+            },
+            {
+              "description": "A description of the error, if one occurs during execution",
+              "name": "Error Message",
+              "type": "text"
+            }
+          ],
+          "package_name": "messaging",
+          "search_keywords": [],
+          "self": "https://api.pd-staging.com/incident_workflows/actions/m3demo.pd-staging.com:messaging:send-message:1",
+          "tags": [],
+          "type": "action",
+          "version": 1
+        },
+        {
+          "action_type": "action",
+          "created_at": "2023-03-03T19:11:16.866+00:00",
+          "created_by_user_id": "PK15CMJ",
+          "description": "Send a message through the Flexible Notification Platform.",
+          "domain_name": "m3demo.pd-staging.com",
+          "function_name": "send-message",
+          "id": "m3demo.pd-staging.com:messaging:send-message:2",
+          "inputs": [
+            {
+              "advanced": false,
+              "description": "The address to send the message to.",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "To Address",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "The body of the email, as HTML.",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Message Body",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "What type of message to send.",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Channel Type",
+              "type": "singleChoice"
+            },
+            {
+              "advanced": false,
+              "description": "Optionally specify the subject line for channels that support it.",
+              "is_hidden": false,
+              "is_required": false,
+              "metadata": "",
+              "name": "Subject",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.assignee}}",
+              "description": "ID of the user who is assigned to the incident. If multiple users are assigned, the ID of the first user will be used.",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "User ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.account_id}}",
+              "description": "ID of the account this workflow is in",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Account ID",
+              "type": "text"
+            }
+          ],
+          "metadata": "{\"entitlementUrl\":\"https://www.pagerduty.com/pricing/incident-management/\",\"entitlementDescription\":\"This functionality is available to customers on the Business and Enterprise plans for Incident Management.\",\"entitlementDisplayName\":\"The Business and Enterprise plans for Incident Management\",\"entitlementCallToActionText\":\"Learn More\"}",
+          "name": "Messaging: Send Message",
+          "outputs": [
+            {
+              "description": "The result of the request",
+              "name": "Result",
+              "type": "text"
+            },
+            {
+              "description": "A description of the error, if one occurs during execution",
+              "name": "Error Message",
+              "type": "text"
+            }
+          ],
+          "package_name": "messaging",
+          "search_keywords": [],
+          "self": "https://api.pd-staging.com/incident_workflows/actions/m3demo.pd-staging.com:messaging:send-message:2",
+          "tags": [],
+          "type": "action",
+          "version": 2
+        },
+        {
+          "action_type": "action",
+          "created_at": "2024-03-27T15:04:05.422+00:00",
+          "created_by_user_id": "PHKEBDR",
+          "description": "Assign the incident to a Schedule, User or Escalation Policy",
+          "domain_name": "pagerduty.com",
+          "function_name": "assign-incident",
+          "id": "pagerduty.com:assignment-workflows:assign-incident:1",
+          "inputs": [
+            {
+              "advanced": false,
+              "default_value": "{{incident.id}}",
+              "description": "Required Incident ID",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Incident ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.assignee}}",
+              "description": "ID of the user who is assigned to the incident. If multiple users are assigned, the ID of the first user will be used.",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Assigned User ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "{{incident.account_id}}",
+              "description": "ID of the account this workflow is in",
+              "is_hidden": true,
+              "is_required": false,
+              "metadata": "",
+              "name": "Account ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "Select id(s) that represent one of: Schedule, User or Escalation Policy to assign the incident to.",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "{\"ref\":{\"type\":\"assignment_assignee\"}}",
+              "name": "Assign to",
+              "type": "multipleChoice"
+            }
+          ],
+          "metadata": "{\"entitlementUrl\":\"https://www.pagerduty.com/pricing/incident-management/\",\"entitlementDescription\":\"This functionality is available to customers on the Business and Enterprise plans for Incident Management.\",\"entitlementDisplayName\":\"The Business and Enterprise plans for Incident Management\",\"entitlementCallToActionText\":\"Learn More\"}",
+          "name": "Assign the Incident",
+          "outputs": [
+            {
+              "description": "Value that shows if the action was successful or not. Either \"Success\" or \"Failed\"",
+              "name": "Result",
+              "type": "text"
+            },
+            {
+              "description": "Brief description of what the action did or if it failed.",
+              "name": "Result Summary",
+              "type": "text"
+            },
+            {
+              "description": "Brief description that is populated if the action failed.",
+              "name": "Error",
+              "type": "text"
+            }
+          ],
+          "package_name": "assignment-workflows",
+          "search_keywords": [
+            "incident",
+            "user",
+            "assign",
+            "schedule",
+            "assignment",
+            "escalation"
+          ],
+          "self": "https://api.pd-staging.com/incident_workflows/actions/pagerduty.com:assignment-workflows:assign-incident:1",
+          "tags": [
+            "incident",
+            "user",
+            "assign",
+            "schedule",
+            "assignment",
+            "escalation"
+          ],
+          "type": "action",
+          "version": 1
+        },
+        {
+          "action_type": "action",
+          "created_at": "2026-02-18T21:33:14.271+00:00",
+          "created_by_user_id": "PHKEBDR",
+          "description": "Enable or disable \"Protected from scale-in\" on selected ASG instances",
+          "domain_name": "pagerduty.com",
+          "function_name": "auto-scaling-set-instance-protection",
+          "id": "pagerduty.com:aws:auto-scaling-set-instance-protection:1",
+          "inputs": [
+            {
+              "advanced": false,
+              "connection_type_id": "pagerduty.com:aws:integration:1",
+              "description": "AWS connection",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Integration",
+              "type": "connection"
+            },
+            {
+              "advanced": false,
+              "description": "Auto Scaling Group name",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Auto Scaling Group Name",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "One or more EC2 instance IDs (comma-separated)",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Instance IDs",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "us-east-1",
+              "description": "AWS region",
+              "is_hidden": false,
+              "is_required": false,
+              "metadata": "",
+              "name": "Region",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "Set true to protect from scale-in; false to remove protection",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Protected From Scale In",
+              "type": "singleChoice"
+            }
+          ],
+          "metadata": "{\"entitlementUrl\":\"https://www.pagerduty.com/pricing/operations-cloud-limited/\",\"entitlementDescription\":\"This action is not available on your current subscription.\",\"entitlementDisplayName\":\"Available on OpsCloud Plan\",\"entitlementCallToActionText\":\"Learn More\"}",
+          "name": "Auto Scaling: Set Instance Protection",
+          "outputs": [
+            {
+              "description": "ASG targeted",
+              "name": "ASG Name",
+              "type": "text"
+            },
+            {
+              "description": "Instance IDs we attempted to set protection on",
+              "name": "Protected Instance IDs",
+              "type": "text"
+            },
+            {
+              "description": "The protection value applied",
+              "name": "Protected From Scale In",
+              "type": "text"
+            },
+            {
+              "description": "Value that shows if the action was successful or not. Either \"Success\" or \"Failed\"",
+              "name": "Result",
+              "type": "text"
+            },
+            {
+              "description": "Brief description of what the action did or if it failed",
+              "name": "Result Summary",
+              "type": "text"
+            },
+            {
+              "description": "Brief description that is populated if the action failed",
+              "name": "Error",
+              "type": "text"
+            }
+          ],
+          "package_name": "aws",
+          "search_keywords": [
+            "aws",
+            "auto scaling",
+            "asg",
+            "ec2",
+            "instance",
+            "protection",
+            "scale-in"
+          ],
+          "self": "https://api.pd-staging.com/incident_workflows/actions/pagerduty.com:aws:auto-scaling-set-instance-protection:1",
+          "tags": [
+            "aws",
+            "auto scaling",
+            "asg",
+            "ec2"
+          ],
+          "type": "action",
+          "version": 1
+        },
+        {
+          "action_type": "action",
+          "created_at": "2026-02-18T21:20:47.761+00:00",
+          "created_by_user_id": "PHKEBDR",
+          "description": "Terminate an instance that belongs to an ASG. Optionally preserve capacity by not decrementing Desired.",
+          "domain_name": "pagerduty.com",
+          "function_name": "auto-scaling-terminate-instance-in-auto-scaling-group",
+          "id": "pagerduty.com:aws:auto-scaling-terminate-instance-in-auto-scaling-group:1",
+          "inputs": [
+            {
+              "advanced": false,
+              "connection_type_id": "pagerduty.com:aws:integration:1",
+              "description": "AWS connection",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Integration",
+              "type": "connection"
+            },
+            {
+              "advanced": false,
+              "description": "EC2 instance ID to terminate",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Instance ID",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "us-east-1",
+              "description": "AWS region",
+              "is_hidden": false,
+              "is_required": false,
+              "metadata": "",
+              "name": "Region",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "false",
+              "description": "Whether to reduce Desired when terminating",
+              "is_hidden": false,
+              "is_required": false,
+              "metadata": "",
+              "name": "Should Decrement Desired Capacity",
+              "type": "singleChoice"
+            }
+          ],
+          "metadata": "{\"entitlementUrl\":\"https://www.pagerduty.com/pricing/operations-cloud-limited/\",\"entitlementDescription\":\"This action is not available on your current subscription.\",\"entitlementDisplayName\":\"Available on OpsCloud Plan\",\"entitlementCallToActionText\":\"Learn More\"}",
+          "name": "Auto Scaling: Terminate Instance In Auto Scaling Group",
+          "outputs": [
+            {
+              "description": "Instance ID that was terminated",
+              "name": "Instance ID",
+              "type": "text"
+            },
+            {
+              "description": "Region where termination occurred",
+              "name": "Region",
+              "type": "text"
+            },
+            {
+              "description": "Whether desired capacity was decremented",
+              "name": "Should Decrement Desired Capacity",
+              "type": "text"
+            },
+            {
+              "description": "Auto Scaling activity ID from response",
+              "name": "Activity ID",
+              "type": "text"
+            },
+            {
+              "description": "Status code from activity",
+              "name": "Activity Status",
+              "type": "text"
+            },
+            {
+              "description": "Description from activity",
+              "name": "Activity Description",
+              "type": "text"
+            },
+            {
+              "description": "Value that shows if the action was successful or not. Either \"Success\" or \"Failed\"",
+              "name": "Result",
+              "type": "text"
+            },
+            {
+              "description": "Brief description of what the action did or if it failed",
+              "name": "Result Summary",
+              "type": "text"
+            },
+            {
+              "description": "Brief description that is populated if the action failed",
+              "name": "Error",
+              "type": "text"
+            }
+          ],
+          "package_name": "aws",
+          "search_keywords": [
+            "aws",
+            "auto scaling",
+            "asg",
+            "ec2",
+            "instance",
+            "terminate"
+          ],
+          "self": "https://api.pd-staging.com/incident_workflows/actions/pagerduty.com:aws:auto-scaling-terminate-instance-in-auto-scaling-group:1",
+          "tags": [
+            "aws",
+            "auto scaling",
+            "asg",
+            "ec2"
+          ],
+          "type": "action",
+          "version": 1
+        },
+        {
+          "action_type": "action",
+          "created_at": "2025-10-07T14:26:58.87+00:00",
+          "created_by_user_id": "PHKEBDR",
+          "description": "Get AWS CloudWatch logs by running a query",
+          "domain_name": "pagerduty.com",
+          "function_name": "cloudwatch-query",
+          "id": "pagerduty.com:aws:cloudwatch-query:1",
+          "inputs": [
+            {
+              "advanced": false,
+              "connection_type_id": "pagerduty.com:aws:integration:1",
+              "description": "Select an AWS Lambda connection from the list.",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Integration",
+              "type": "connection"
+            },
+            {
+              "advanced": false,
+              "description": "Enter the CloudWatch Logs Insights query to run.",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Search Query",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "default_value": "us-east-1",
+              "description": "The region in which the function is defined. If left blank, uses the default region configured for the integration.",
+              "is_hidden": false,
+              "is_required": false,
+              "metadata": "",
+              "name": "Region",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "Enter the names of the log groups to query separated by commas.",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Log Group Names",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "Enter the start time for the query in ISO 8601 format. Ex: 2023-01-01T00:00:00Z",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Start Time",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "Enter the end time for the query in ISO 8601 format. Ex: 2023-01-01T01:00:00Z",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "End Time",
+              "type": "text"
+            },
+            {
+              "advanced": false,
+              "description": "If true, the JSON output will be pretty printed for easier reading.",
+              "is_hidden": false,
+              "is_required": true,
+              "metadata": "",
+              "name": "Human Readable Logs",
+              "type": "boolean"
+            },
+            {
+              "advanced": false,
+              "default_value": "100",
+              "description": "Enter the maximum number of log events to return. Default is 100, max is 1000.",
+              "is_hidden": false,
+              "is_required": false,
+              "metadata": "{\"max\": 1000}",
+              "name": "Result Limit",
+              "type": "integer"
+            }
+          ],
+          "metadata": "{\"entitlementUrl\":\"https://www.pagerduty.com/pricing/incident-management/\",\"entitlementDescription\":\"This functionality is available to customers on the Business and Enterprise plans for Incident Management.\",\"entitlementDisplayName\":\"The Business and Enterprise plans for Incident Management\",\"entitlementCallToActionText\":\"Learn More\"}",
+          "name": "AWS: Get Cloudwatch Logs by Query",
+          "outputs": [
+            {
+              "description": "Log query results (parsed JSON from the CloudWatch query response)",
+              "name": "Logs",
+              "type": "json"
+            },
+            {
+              "description": "The number of log events returned from the query",
+              "name": "Log Count",
+              "type": "integer"
+            },
+            {
+              "description": "The number of log groups that were queried",
+              "name": "Log Groups Count",
+              "type": "integer"
+            },
+            {
+              "description": "Query string that was used to fetch the logs",
+              "name": "Query Used",
+              "type": "text"
+            },
+            {
+              "description": "Start time used for the query",
+              "name": "Time Range Start",
+              "type": "text"
+            },
+            {
+              "description": "End time used for the query",
+              "name": "Time Range End",
+              "type": "text"
+            },
+            {
+              "description": "The ID of the query job",
+              "name": "Query Id",
+              "type": "text"
+            },
+            {
+              "description": "The status of the query job",
+              "name": "Search Status",
+              "type": "text"
+            },
+            {
+              "description": "Indicates if there are more results available",
+              "name": "Has More Results",
+              "type": "text"
+            },
+            {
+              "description": "Token to use to fetch the next set of results if there are more results available. A null response means that hasMoreResults is false or you didn't include @timestamp in your Cloudwatch query. Can miss some results if logs are being ingested rapidly.",
+              "name": "Next Token",
+              "type": "text"
+            },
+            {
+              "description": "The duration of the query in milliseconds to the closest second",
+              "name": "Search Duration",
+              "type": "integer"
+            },
+            {
+              "description": "Value that shows if the action was successful or not. Either \"Success\" or \"Failed\"",
+              "name": "Result",
+              "type": "text"
+            },
+            {
+              "description": "Brief description of what the action did or if it failed",
+              "name": "Result Summary",
+              "type": "text"
+            },
+            {
+              "description": "Brief description that is populated if the action failed",
+              "name": "Error",
+              "type": "text"
+            }
+          ],
+          "package_name": "aws",
+          "search_keywords": [
+            "aws",
+            "cloudwatch"
+          ],
+          "self": "https://api.pd-staging.com/incident_workflows/actions/pagerduty.com:aws:cloudwatch-query:1",
+          "tags": [
+            "aws",
+            "cloudwatch"
+          ],
+          "type": "action",
+          "version": 1
+        }
+      ],
+      "limit": 10,
+      "more": true,
+      "next_cursor": "WyJwYWdlcmR1dHkuY29tOmF3czpjbG91ZHdhdGNoLXF1ZXJ5OjEiXQ==",
+      "next_page_token": "WyJwYWdlcmR1dHkuY29tOmF3czpjbG91ZHdhdGNoLXF1ZXJ5OjEiXQ=="
+    }
+  }
+}

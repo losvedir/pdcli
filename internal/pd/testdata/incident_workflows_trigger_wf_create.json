@@ -1,0 +1,30 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/incident_workflows",
+    "body": {
+      "incident_workflow": {
+        "name": "pdcli_trigger_wf_1776540301",
+        "type": "incident_workflow"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "incident_workflow": {
+        "created_at": "2026-04-18T19:25:01.766Z",
+        "description": null,
+        "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/PXVHG11",
+        "id": "PXVHG11",
+        "is_enabled": true,
+        "name": "pdcli_trigger_wf_1776540301",
+        "self": "https://api.pd-staging.com/incident_workflows/PXVHG11",
+        "steps": [],
+        "summary": "pdcli_trigger_wf_1776540301",
+        "team": null,
+        "type": "incident_workflow"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/incident_workflows/triggers/e4d81aa3-d29c-42ad-acf3-b7a9f7ee644f",
+    "body": {
+      "trigger": {
+        "is_subscribed_to_all_services": true
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "trigger": {
+        "id": "e4d81aa3-d29c-42ad-acf3-b7a9f7ee644f",
+        "is_disabled": false,
+        "is_subscribed_to_all_services": true,
+        "permissions": {
+          "restricted": false
+        },
+        "self": "https://api.pd-staging.com/incident_workflows/triggers/e4d81aa3-d29c-42ad-acf3-b7a9f7ee644f",
+        "services": [],
+        "trigger_type": "manual",
+        "trigger_type_name": "Manual Trigger",
+        "trigger_url": "https://api.pd-staging.com/incident_workflows/triggers/e4d81aa3-d29c-42ad-acf3-b7a9f7ee644f/start",
+        "type": "workflow_trigger",
+        "workflow": {
+          "created_at": "2026-04-18T19:25:01.766Z",
+          "description": null,
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/PXVHG11",
+          "id": "PXVHG11",
+          "name": "pdcli_trigger_wf_1776540301",
+          "published": false,
+          "self": "https://api.pd-staging.com/incident_workflows/PXVHG11",
+          "type": "workflow_reference"
+        },
+        "workflow_id": "PXVHG11",
+        "workflow_name": "pdcli_trigger_wf_1776540301"
+      }
+    }
+  }
+}

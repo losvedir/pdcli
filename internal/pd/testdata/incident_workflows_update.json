@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/incident_workflows/PEETHSE",
+    "body": {
+      "incident_workflow": {
+        "description": "CLI lifecycle test workflow updated"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "incident_workflow": {
+        "created_at": "2026-04-18T19:17:59.138Z",
+        "description": "CLI lifecycle test workflow updated",
+        "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/PEETHSE",
+        "id": "PEETHSE",
+        "is_enabled": true,
+        "name": "pdcli_wf_1776539878",
+        "self": "https://api.pd-staging.com/incident_workflows/PEETHSE",
+        "steps": [],
+        "summary": "pdcli_wf_1776539878",
+        "team": null,
+        "type": "incident_workflow"
+      }
+    }
+  }
+}

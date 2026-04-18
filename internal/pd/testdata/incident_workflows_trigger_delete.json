@@ -1,0 +1,9 @@
+{
+  "request": {
+    "method": "DELETE",
+    "path": "/incident_workflows/triggers/e4d81aa3-d29c-42ad-acf3-b7a9f7ee644f"
+  },
+  "response": {
+    "status": 204
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "request": {
+    "method": "DELETE",
+    "path": "/incident_workflows/PEETHSE"
+  },
+  "response": {
+    "status": 200,
+    "body": {}
+  }
+}

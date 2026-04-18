@@ -1,0 +1,126 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/incident_workflows"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "incident_workflows": [
+        {
+          "created_at": "2025-03-18T14:44:34.253Z",
+          "description": "",
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/PAV02OM",
+          "id": "PAV02OM",
+          "is_enabled": false,
+          "name": "test for inputs",
+          "self": "https://api.pd-staging.com/incident_workflows/PAV02OM",
+          "summary": "test for inputs",
+          "type": "incident_workflow"
+        },
+        {
+          "created_at": "2024-12-10T16:21:22.560Z",
+          "description": "",
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/PHR2JFB",
+          "id": "PHR2JFB",
+          "is_enabled": false,
+          "name": "test of an integration",
+          "self": "https://api.pd-staging.com/incident_workflows/PHR2JFB",
+          "summary": "test of an integration",
+          "type": "incident_workflow"
+        },
+        {
+          "created_at": "2024-10-30T18:23:26.431Z",
+          "description": "Posts incidents automatically to the External status page and notify external subscribers",
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/P8JP865",
+          "id": "P8JP865",
+          "is_enabled": true,
+          "name": "Resolved - Post to Other Logout Page (Private)",
+          "self": "https://api.pd-staging.com/incident_workflows/P8JP865",
+          "summary": "Resolved - Post to Other Logout Page (Private)",
+          "type": "incident_workflow"
+        },
+        {
+          "created_at": "2024-10-30T18:23:26.426Z",
+          "description": "Posts incidents automatically to the External status page and notify external subscribers",
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/PPVA8IV",
+          "id": "PPVA8IV",
+          "is_enabled": true,
+          "name": "Acknowledged - Post to Other Logout Page (Private)",
+          "self": "https://api.pd-staging.com/incident_workflows/PPVA8IV",
+          "summary": "Acknowledged - Post to Other Logout Page (Private)",
+          "type": "incident_workflow"
+        },
+        {
+          "created_at": "2024-10-30T18:23:26.422Z",
+          "description": "Posts incidents automatically to the External status page and notify external subscribers",
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/PT4L9XI",
+          "id": "PT4L9XI",
+          "is_enabled": true,
+          "name": "Triggered - Post to Other Logout Page (Private)",
+          "self": "https://api.pd-staging.com/incident_workflows/PT4L9XI",
+          "summary": "Triggered - Post to Other Logout Page (Private)",
+          "type": "incident_workflow"
+        },
+        {
+          "created_at": "2024-10-30T18:23:25.693Z",
+          "description": "Posts incidents automatically to the External status page and notify external subscribers",
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/P5LWQVH",
+          "id": "P5LWQVH",
+          "is_enabled": true,
+          "name": "Resolved - Post to Logout Test (Private)",
+          "self": "https://api.pd-staging.com/incident_workflows/P5LWQVH",
+          "summary": "Resolved - Post to Logout Test (Private)",
+          "type": "incident_workflow"
+        },
+        {
+          "created_at": "2024-10-30T18:23:25.692Z",
+          "description": "Posts incidents automatically to the External status page and notify external subscribers",
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/P9XHR87",
+          "id": "P9XHR87",
+          "is_enabled": true,
+          "name": "Triggered - Post to Logout Test (Private)",
+          "self": "https://api.pd-staging.com/incident_workflows/P9XHR87",
+          "summary": "Triggered - Post to Logout Test (Private)",
+          "type": "incident_workflow"
+        },
+        {
+          "created_at": "2024-10-30T18:23:25.679Z",
+          "description": "Posts incidents automatically to the External status page and notify external subscribers",
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/PQ75RKX",
+          "id": "PQ75RKX",
+          "is_enabled": true,
+          "name": "Acknowledged - Post to Logout Test (Private)",
+          "self": "https://api.pd-staging.com/incident_workflows/PQ75RKX",
+          "summary": "Acknowledged - Post to Logout Test (Private)",
+          "type": "incident_workflow"
+        },
+        {
+          "created_at": "2023-01-27T14:41:38.713Z",
+          "description": null,
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/PMSZ90H",
+          "id": "PMSZ90H",
+          "is_enabled": true,
+          "name": "Manual one",
+          "self": "https://api.pd-staging.com/incident_workflows/PMSZ90H",
+          "summary": "Manual one",
+          "type": "incident_workflow"
+        },
+        {
+          "created_at": "2023-01-27T14:37:45.935Z",
+          "description": null,
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/PNEMN5Q",
+          "id": "PNEMN5Q",
+          "is_enabled": true,
+          "name": "Let's see how this works",
+          "self": "https://api.pd-staging.com/incident_workflows/PNEMN5Q",
+          "summary": "Let's see how this works",
+          "type": "incident_workflow"
+        }
+      ],
+      "limit": 25,
+      "more": false,
+      "offset": 0
+    }
+  }
+}
