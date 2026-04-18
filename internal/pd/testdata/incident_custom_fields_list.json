@@ -1,0 +1,30 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/incidents/custom_fields"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "fields": [
+        {
+          "created_at": "2023-09-05T15:15:15Z",
+          "data_type": "string",
+          "default_value": "Green",
+          "description": "The Color",
+          "display_name": "Color",
+          "enabled": true,
+          "field_type": "single_value",
+          "id": "PCAZ306",
+          "incident_type": "P12JJ3S",
+          "name": "color",
+          "origin": "PAGERDUTY",
+          "self": "https://api.pd-staging.com/incidents/types/P12JJ3S/custom_fields/PCAZ306",
+          "summary": "color",
+          "type": "field",
+          "updated_at": "2023-09-05T15:15:15Z"
+        }
+      ]
+    }
+  }
+}

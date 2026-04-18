@@ -1,0 +1,56 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/incidents/custom_fields",
+    "body": {
+      "field": {
+        "data_type": "string",
+        "display_name": "Region",
+        "field_options": [
+          {
+            "data": {
+              "data_type": "string",
+              "value": "us-east"
+            }
+          }
+        ],
+        "field_type": "single_value_fixed",
+        "name": "region"
+      }
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "field": {
+        "created_at": "2026-04-18T18:35:44Z",
+        "data_type": "string",
+        "default_value": null,
+        "description": null,
+        "display_name": "Region",
+        "enabled": true,
+        "field_options": [
+          {
+            "created_at": "2026-04-18T18:35:44Z",
+            "data": {
+              "data_type": "string",
+              "value": "us-east"
+            },
+            "id": "PVH4X6H",
+            "type": "field_option",
+            "updated_at": "2026-04-18T18:35:44Z"
+          }
+        ],
+        "field_type": "single_value_fixed",
+        "id": "P2Z4K8H",
+        "incident_type": "P12JJ3S",
+        "name": "region",
+        "origin": "PAGERDUTY",
+        "self": "https://api.pd-staging.com/incidents/types/P12JJ3S/custom_fields/P2Z4K8H",
+        "summary": "region",
+        "type": "field",
+        "updated_at": "2026-04-18T18:35:44Z"
+      }
+    }
+  }
+}

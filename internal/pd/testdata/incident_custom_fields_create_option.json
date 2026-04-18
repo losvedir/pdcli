@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/incidents/custom_fields/P2Z4K8H/field_options",
+    "body": {
+      "field_option": {
+        "data": {
+          "data_type": "string",
+          "value": "production"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "field_option": {
+        "created_at": "2026-04-18T18:35:45Z",
+        "data": {
+          "data_type": "string",
+          "value": "production"
+        },
+        "id": "PS7GWUU",
+        "type": "field_option",
+        "updated_at": "2026-04-18T18:35:45Z"
+      }
+    }
+  }
+}

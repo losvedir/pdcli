@@ -1,0 +1,9 @@
+{
+  "request": {
+    "method": "DELETE",
+    "path": "/incidents/custom_fields/P2Z4K8H/field_options/PS7GWUU"
+  },
+  "response": {
+    "status": 204
+  }
+}
