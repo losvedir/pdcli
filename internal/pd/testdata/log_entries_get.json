@@ -1,0 +1,46 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/log_entries/RPC6IL4O19CAQOX5H5RTXBZVG4"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "log_entry": {
+        "agent": {
+          "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+          "id": "PPVUD2L",
+          "self": "https://api.pd-staging.com/services/PPVUD2L",
+          "summary": "Alerts+Incidents",
+          "type": "service_reference"
+        },
+        "channel": {
+          "type": ""
+        },
+        "contexts": [],
+        "created_at": "2026-04-10T16:09:52Z",
+        "html_url": null,
+        "id": "RPC6IL4O19CAQOX5H5RTXBZVG4",
+        "incident": {
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+          "id": "Q00ON8715W9M18",
+          "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+          "summary": "[#108] Test incident from pdcli",
+          "type": "incident_reference"
+        },
+        "message": "Incident Workflow Resolved - Post to Logout Test (Private) completed with an error: \nStep \"Post to external status page\" did not complete successfully: Status page P0EAG9K is not affected by incident Q00ON8715W9M18.",
+        "self": "https://api.pd-staging.com/log_entries/RPC6IL4O19CAQOX5H5RTXBZVG4",
+        "service": {
+          "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+          "id": "PPVUD2L",
+          "self": "https://api.pd-staging.com/services/PPVUD2L",
+          "summary": "Alerts+Incidents",
+          "type": "service_reference"
+        },
+        "summary": "Incident Workflow \"Resolved - Post to Logout Test (Private)\" completed with an error.",
+        "teams": [],
+        "type": "workflow_log_entry_log_entry"
+      }
+    }
+  }
+}

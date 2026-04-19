@@ -1,0 +1,49 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/licenses"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "licenses": [
+        {
+          "allocations_available": 0,
+          "current_value": 5,
+          "description": "",
+          "html_url": null,
+          "id": "PXJCRLJ",
+          "name": "Enterprise Incident Management (Full User)",
+          "role_group": "FullUser",
+          "self": null,
+          "summary": "Enterprise Incident Management (Full User)",
+          "type": "license",
+          "valid_roles": [
+            "owner",
+            "admin",
+            "user",
+            "limited_user",
+            "observer",
+            "restricted_access"
+          ]
+        },
+        {
+          "allocations_available": 9,
+          "current_value": 1,
+          "description": "",
+          "html_url": null,
+          "id": "PUNRR9W",
+          "name": "Enterprise Incident Management (Stakeholder)",
+          "role_group": "Stakeholder",
+          "self": null,
+          "summary": "Enterprise Incident Management (Stakeholder)",
+          "type": "license",
+          "valid_roles": [
+            "read_only_user",
+            "read_only_limited_user"
+          ]
+        }
+      ]
+    }
+  }
+}

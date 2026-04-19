@@ -1,0 +1,938 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/log_entries"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "limit": 25,
+      "log_entries": [
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:52Z",
+          "html_url": null,
+          "id": "RPC6IL4O19CAQOX5H5RTXBZVG4",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Incident Workflow Resolved - Post to Logout Test (Private) completed with an error: \nStep \"Post to external status page\" did not complete successfully: Status page P0EAG9K is not affected by incident Q00ON8715W9M18.",
+          "self": "https://api.pd-staging.com/log_entries/RPC6IL4O19CAQOX5H5RTXBZVG4",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Resolved - Post to Logout Test (Private)\" completed with an error.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:52Z",
+          "html_url": null,
+          "id": "R928H7N7J5NAB9LQFY3NJ05PUX",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Incident Workflow Triggered - Post to Other Logout Page (Private) completed with an error: \nStep \"Post to external status page\" did not complete successfully: Status page PJAJGX4 is not affected by incident Q00ON8715W9M18.",
+          "self": "https://api.pd-staging.com/log_entries/R928H7N7J5NAB9LQFY3NJ05PUX",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Triggered - Post to Other Logout Page (Private)\" completed with an error.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:52Z",
+          "html_url": null,
+          "id": "R5TILRHN2K0UORT5L0ABQRJV9A",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Incident Workflow Resolved - Post to Other Logout Page (Private) completed with an error: \nStep \"Post to external status page\" did not complete successfully: Status page PJAJGX4 is not affected by incident Q00ON8715W9M18.",
+          "self": "https://api.pd-staging.com/log_entries/R5TILRHN2K0UORT5L0ABQRJV9A",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Resolved - Post to Other Logout Page (Private)\" completed with an error.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:52Z",
+          "html_url": null,
+          "id": "RRNYXLU0V40KZZ9ML2UVIBS1CI",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Incident Workflow Triggered - Post to Logout Test (Private) completed with an error: \nStep \"Post to external status page\" did not complete successfully: Status page P0EAG9K is not affected by incident Q00ON8715W9M18.",
+          "self": "https://api.pd-staging.com/log_entries/RRNYXLU0V40KZZ9ML2UVIBS1CI",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Triggered - Post to Logout Test (Private)\" completed with an error.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:20Z",
+          "html_url": null,
+          "id": "R6Y1KHT7YEFZ2TSMPZHTY4NC73",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": null,
+          "self": "https://api.pd-staging.com/log_entries/R6Y1KHT7YEFZ2TSMPZHTY4NC73",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Let's see how this works\" completed.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:19Z",
+          "html_url": null,
+          "id": "R02JAIPIR4SJRAYTXKOC9QZHM0",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Workflow: https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/P5LWQVH",
+          "self": "https://api.pd-staging.com/log_entries/R02JAIPIR4SJRAYTXKOC9QZHM0",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Resolved - Post to Logout Test (Private)\" started via Conditional Trigger.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          },
+          "channel": {
+            "type": "incident_workflow"
+          },
+          "channels": "email",
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:19Z",
+          "html_url": null,
+          "id": "R2MK7ZY7NNWAQWXFU3157SCPU9",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Please help me with Test incident from pdcli - https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+          "responder": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/P5I6IQI",
+            "id": "P5I6IQI",
+            "self": "https://api.pd-staging.com/users/P5I6IQI",
+            "summary": "Limited Fella",
+            "type": "user_reference"
+          },
+          "self": "https://api.pd-staging.com/log_entries/R2MK7ZY7NNWAQWXFU3157SCPU9",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Responder requested by Gabriel Durazo through the website to Limited Fella.",
+          "teams": [],
+          "type": "responder_request_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:19Z",
+          "html_url": null,
+          "id": "RNGNLWZXO6DRQM9KSM78EL22FZ",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Workflow: https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/P8JP865",
+          "self": "https://api.pd-staging.com/log_entries/RNGNLWZXO6DRQM9KSM78EL22FZ",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Resolved - Post to Other Logout Page (Private)\" started via Conditional Trigger.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:18Z",
+          "html_url": null,
+          "id": "R6RZT7QQDFAB0NR6IWS8ICVPFO",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": null,
+          "self": "https://api.pd-staging.com/log_entries/R6RZT7QQDFAB0NR6IWS8ICVPFO",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Let's see how this works\" started via Conditional Trigger.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:18Z",
+          "html_url": null,
+          "id": "R0P4Y2R9VZPNRMEBA41RNCFAE5",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Workflow: https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/P9XHR87",
+          "self": "https://api.pd-staging.com/log_entries/R0P4Y2R9VZPNRMEBA41RNCFAE5",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Triggered - Post to Logout Test (Private)\" started via Conditional Trigger.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:18Z",
+          "html_url": null,
+          "id": "R1KE7ZZA4Y9WEMOINNSGV6T0EJ",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Workflow: https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/PT4L9XI",
+          "self": "https://api.pd-staging.com/log_entries/R1KE7ZZA4Y9WEMOINNSGV6T0EJ",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Triggered - Post to Other Logout Page (Private)\" started via Conditional Trigger.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          },
+          "changeset": [
+            "Updated color to Green"
+          ],
+          "channel": {
+            "changeset": {
+              "customer_fields": [
+                {
+                  "id": "PCAZ306",
+                  "name": "color",
+                  "namespace": "incidents",
+                  "old_value": null,
+                  "value": "Green"
+                }
+              ]
+            }
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:18Z",
+          "html_url": null,
+          "id": "R7H157197SXFZQS04BNB0MRESB",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "self": "https://api.pd-staging.com/log_entries/R7H157197SXFZQS04BNB0MRESB",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Custom field updated by Gabriel Durazo\ncolor.",
+          "teams": [],
+          "type": "custom_field_value_change_log_entry"
+        },
+        {
+          "channel": {
+            "notification": {
+              "address": "Pixel 6a",
+              "conferenceAddress": null,
+              "status": "address_not_allowed",
+              "type": "android_push_notification"
+            },
+            "type": "auto"
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:18Z",
+          "html_url": null,
+          "id": "R7P6MU5W11XTYHC75Y5Y2HJPEN",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "self": "https://api.pd-staging.com/log_entries/R7P6MU5W11XTYHC75Y5Y2HJPEN",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Notified Gabriel Durazo by push notification.",
+          "teams": [],
+          "type": "notify_log_entry",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          },
+          "channel": {
+            "type": "api"
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:16Z",
+          "event_details": {},
+          "html_url": null,
+          "id": "R0OA4F5604L8OVM0HRK9LXTTHZ",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "self": "https://api.pd-staging.com/log_entries/R0OA4F5604L8OVM0HRK9LXTTHZ",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Resolved by Gabriel Durazo.",
+          "teams": [],
+          "type": "resolve_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "assignees": [
+            {
+              "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+              "id": "PGWQHXP",
+              "self": "https://api.pd-staging.com/users/PGWQHXP",
+              "summary": "Gabriel Durazo",
+              "type": "user_reference"
+            }
+          ],
+          "channel": {
+            "type": "auto"
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:16Z",
+          "html_url": null,
+          "id": "R6F67R8JN261T3XBA8315JF8YT",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "self": "https://api.pd-staging.com/log_entries/R6F67R8JN261T3XBA8315JF8YT",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Assigned to Gabriel Durazo.",
+          "teams": [],
+          "type": "assign_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          },
+          "channel": {
+            "summary": "Test incident from pdcli",
+            "type": "api"
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:09:16Z",
+          "event_details": {
+            "description": "Test incident from pdcli"
+          },
+          "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18/log_entries/RRN3VKZJ6PD8OM0EZ7VUD5C7ZK",
+          "id": "RRN3VKZJ6PD8OM0EZ7VUD5C7ZK",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q00ON8715W9M18",
+            "id": "Q00ON8715W9M18",
+            "self": "https://api.pd-staging.com/incidents/Q00ON8715W9M18",
+            "summary": "[#108] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "self": "https://api.pd-staging.com/log_entries/RRN3VKZJ6PD8OM0EZ7VUD5C7ZK",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Triggered through the website.",
+          "teams": [],
+          "type": "trigger_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:08:49Z",
+          "html_url": null,
+          "id": "R82LSYRN8DQZ2CVQZA66V44UBS",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "id": "Q0CRGBI4JDZHIR",
+            "self": "https://api.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "summary": "[#107] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Incident Workflow Resolved - Post to Other Logout Page (Private) completed with an error: \nStep \"Post to external status page\" did not complete successfully: Status page PJAJGX4 is not affected by incident Q0CRGBI4JDZHIR.",
+          "self": "https://api.pd-staging.com/log_entries/R82LSYRN8DQZ2CVQZA66V44UBS",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Resolved - Post to Other Logout Page (Private)\" completed with an error.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:08:49Z",
+          "html_url": null,
+          "id": "R01HLAMQCG5F6ZT028YDJP7XNN",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "id": "Q0CRGBI4JDZHIR",
+            "self": "https://api.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "summary": "[#107] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Incident Workflow Resolved - Post to Logout Test (Private) completed with an error: \nStep \"Post to external status page\" did not complete successfully: Status page P0EAG9K is not affected by incident Q0CRGBI4JDZHIR.",
+          "self": "https://api.pd-staging.com/log_entries/R01HLAMQCG5F6ZT028YDJP7XNN",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Resolved - Post to Logout Test (Private)\" completed with an error.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:08:16Z",
+          "html_url": null,
+          "id": "R4BI6HR89M6R16CET02B70UWR8",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "id": "Q0CRGBI4JDZHIR",
+            "self": "https://api.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "summary": "[#107] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Workflow: https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/P8JP865",
+          "self": "https://api.pd-staging.com/log_entries/R4BI6HR89M6R16CET02B70UWR8",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Resolved - Post to Other Logout Page (Private)\" started via Conditional Trigger.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:08:16Z",
+          "html_url": null,
+          "id": "R3SFSRFON92TSGFX9ROILU5KU9",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "id": "Q0CRGBI4JDZHIR",
+            "self": "https://api.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "summary": "[#107] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Workflow: https://pdt-gaberduty.pd-staging.com/incident-workflows/workflows/P5LWQVH",
+          "self": "https://api.pd-staging.com/log_entries/R3SFSRFON92TSGFX9ROILU5KU9",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Resolved - Post to Logout Test (Private)\" started via Conditional Trigger.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "channel": {
+            "notification": {
+              "address": "+14242424262",
+              "conferenceAddress": null,
+              "status": "unknown",
+              "type": "sms"
+            },
+            "type": "auto"
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:08:14Z",
+          "html_url": null,
+          "id": "R0AXZX4D608NFI710MBZU1WZZQ",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "id": "Q0CRGBI4JDZHIR",
+            "self": "https://api.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "summary": "[#107] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "self": "https://api.pd-staging.com/log_entries/R0AXZX4D608NFI710MBZU1WZZQ",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Notified Gabriel Durazo by SMS.",
+          "teams": [],
+          "type": "notify_log_entry",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          },
+          "channel": {
+            "type": "api"
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:08:13Z",
+          "event_details": {},
+          "html_url": null,
+          "id": "R3ITADS7GYW0ETWIWH6B7UJ5X0",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "id": "Q0CRGBI4JDZHIR",
+            "self": "https://api.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "summary": "[#107] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "self": "https://api.pd-staging.com/log_entries/R3ITADS7GYW0ETWIWH6B7UJ5X0",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Resolved by Gabriel Durazo.",
+          "teams": [],
+          "type": "resolve_log_entry"
+        },
+        {
+          "channel": {
+            "notification": {
+              "address": "gdurazo@pagerduty.com",
+              "conferenceAddress": null,
+              "status": "unknown",
+              "type": "email"
+            },
+            "type": "auto"
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:07:14Z",
+          "html_url": null,
+          "id": "R5OKFMMSP7AZL8S4O70WIF5WCP",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "id": "Q0CRGBI4JDZHIR",
+            "self": "https://api.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "summary": "[#107] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "self": "https://api.pd-staging.com/log_entries/R5OKFMMSP7AZL8S4O70WIF5WCP",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Notified Gabriel Durazo by email.",
+          "teams": [],
+          "type": "notify_log_entry",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:06:50Z",
+          "html_url": null,
+          "id": "R8SLOKDSN83EGWXTW9LU2QHX6K",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "id": "Q0CRGBI4JDZHIR",
+            "self": "https://api.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "summary": "[#107] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Incident Workflow Triggered - Post to Logout Test (Private) completed with an error: \nStep \"Post to external status page\" did not complete successfully: Status page P0EAG9K is not affected by incident Q0CRGBI4JDZHIR.",
+          "self": "https://api.pd-staging.com/log_entries/R8SLOKDSN83EGWXTW9LU2QHX6K",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Triggered - Post to Logout Test (Private)\" completed with an error.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        },
+        {
+          "agent": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "channel": {
+            "type": ""
+          },
+          "contexts": [],
+          "created_at": "2026-04-10T16:06:50Z",
+          "html_url": null,
+          "id": "R974T2QS8XO7H2LP1SCY8H2D9U",
+          "incident": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "id": "Q0CRGBI4JDZHIR",
+            "self": "https://api.pd-staging.com/incidents/Q0CRGBI4JDZHIR",
+            "summary": "[#107] Test incident from pdcli",
+            "type": "incident_reference"
+          },
+          "message": "Incident Workflow Triggered - Post to Other Logout Page (Private) completed with an error: \nStep \"Post to external status page\" did not complete successfully: Status page PJAJGX4 is not affected by incident Q0CRGBI4JDZHIR.",
+          "self": "https://api.pd-staging.com/log_entries/R974T2QS8XO7H2LP1SCY8H2D9U",
+          "service": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/service-directory/PPVUD2L",
+            "id": "PPVUD2L",
+            "self": "https://api.pd-staging.com/services/PPVUD2L",
+            "summary": "Alerts+Incidents",
+            "type": "service_reference"
+          },
+          "summary": "Incident Workflow \"Triggered - Post to Other Logout Page (Private)\" completed with an error.",
+          "teams": [],
+          "type": "workflow_log_entry_log_entry"
+        }
+      ],
+      "more": true,
+      "offset": 0,
+      "total": null
+    }
+  }
+}

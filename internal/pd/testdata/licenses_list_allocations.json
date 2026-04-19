@@ -1,0 +1,163 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/license_allocations"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "license_allocations": [
+        {
+          "allocated_at": "2025-12-11T16:47:31",
+          "license": {
+            "description": "",
+            "html_url": null,
+            "id": "PXJCRLJ",
+            "name": "Enterprise Incident Management (Full User)",
+            "role_group": "FullUser",
+            "self": null,
+            "summary": "Enterprise Incident Management (Full User)",
+            "type": "license",
+            "valid_roles": [
+              "owner",
+              "admin",
+              "user",
+              "limited_user",
+              "observer",
+              "restricted_access"
+            ]
+          },
+          "user": {
+            "id": "PGWQHXP",
+            "type": "user_reference"
+          }
+        },
+        {
+          "allocated_at": "2025-12-11T16:47:31",
+          "license": {
+            "description": "",
+            "html_url": null,
+            "id": "PXJCRLJ",
+            "name": "Enterprise Incident Management (Full User)",
+            "role_group": "FullUser",
+            "self": null,
+            "summary": "Enterprise Incident Management (Full User)",
+            "type": "license",
+            "valid_roles": [
+              "owner",
+              "admin",
+              "user",
+              "limited_user",
+              "observer",
+              "restricted_access"
+            ]
+          },
+          "user": {
+            "id": "PCK2GHM",
+            "type": "user_reference"
+          }
+        },
+        {
+          "allocated_at": "2025-12-11T16:47:31",
+          "license": {
+            "description": "",
+            "html_url": null,
+            "id": "PXJCRLJ",
+            "name": "Enterprise Incident Management (Full User)",
+            "role_group": "FullUser",
+            "self": null,
+            "summary": "Enterprise Incident Management (Full User)",
+            "type": "license",
+            "valid_roles": [
+              "owner",
+              "admin",
+              "user",
+              "limited_user",
+              "observer",
+              "restricted_access"
+            ]
+          },
+          "user": {
+            "id": "P5I6IQI",
+            "type": "user_reference"
+          }
+        },
+        {
+          "allocated_at": "2025-12-11T16:47:31",
+          "license": {
+            "description": "",
+            "html_url": null,
+            "id": "PXJCRLJ",
+            "name": "Enterprise Incident Management (Full User)",
+            "role_group": "FullUser",
+            "self": null,
+            "summary": "Enterprise Incident Management (Full User)",
+            "type": "license",
+            "valid_roles": [
+              "owner",
+              "admin",
+              "user",
+              "limited_user",
+              "observer",
+              "restricted_access"
+            ]
+          },
+          "user": {
+            "id": "PT24IIY",
+            "type": "user_reference"
+          }
+        },
+        {
+          "allocated_at": "2025-12-11T16:47:31",
+          "license": {
+            "description": "",
+            "html_url": null,
+            "id": "PXJCRLJ",
+            "name": "Enterprise Incident Management (Full User)",
+            "role_group": "FullUser",
+            "self": null,
+            "summary": "Enterprise Incident Management (Full User)",
+            "type": "license",
+            "valid_roles": [
+              "owner",
+              "admin",
+              "user",
+              "limited_user",
+              "observer",
+              "restricted_access"
+            ]
+          },
+          "user": {
+            "id": "P7KB8V0",
+            "type": "user_reference"
+          }
+        },
+        {
+          "allocated_at": "2025-12-11T16:47:31",
+          "license": {
+            "description": "",
+            "html_url": null,
+            "id": "PUNRR9W",
+            "name": "Enterprise Incident Management (Stakeholder)",
+            "role_group": "Stakeholder",
+            "self": null,
+            "summary": "Enterprise Incident Management (Stakeholder)",
+            "type": "license",
+            "valid_roles": [
+              "read_only_user",
+              "read_only_limited_user"
+            ]
+          },
+          "user": {
+            "id": "P2EESTX",
+            "type": "user_reference"
+          }
+        }
+      ],
+      "limit": 100,
+      "more": false,
+      "offset": 0,
+      "total": 6
+    }
+  }
+}
