@@ -1,0 +1,200 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/notifications",
+    "query": "since=2026-01-01T00:00:00Z\u0026until=2026-04-19T00:00:00Z"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "limit": 25,
+      "more": false,
+      "notifications": [
+        {
+          "address": null,
+          "id": "PTENKLW",
+          "started_at": "2026-02-19T23:16:49Z",
+          "type": "push_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": "gdurazo@pagerduty.com",
+          "id": "PQ4MK96",
+          "started_at": "2026-02-19T23:17:45Z",
+          "type": "email_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": "+14242424262",
+          "id": "P9VBJWG",
+          "started_at": "2026-02-19T23:18:45Z",
+          "type": "sms_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": "+14242424262",
+          "id": "P5JQIHT",
+          "started_at": "2026-02-19T23:19:45Z",
+          "type": "phone_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": null,
+          "id": "PXFNWN0",
+          "started_at": "2026-04-09T17:18:35Z",
+          "type": "push_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": null,
+          "id": "PQVVI2U",
+          "started_at": "2026-04-09T17:42:53Z",
+          "type": "push_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": "gdurazo@pagerduty.com",
+          "id": "PWR4XQ3",
+          "started_at": "2026-04-09T17:43:51Z",
+          "type": "email_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": "+14242424262",
+          "id": "PSEGWAD",
+          "started_at": "2026-04-09T17:44:51Z",
+          "type": "sms_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": "+14242424262",
+          "id": "PZOKS0R",
+          "started_at": "2026-04-09T17:45:51Z",
+          "type": "phone_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": null,
+          "id": "PTM1CEG",
+          "started_at": "2026-04-09T19:49:04Z",
+          "type": "push_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": null,
+          "id": "PB86IZ8",
+          "started_at": "2026-04-10T16:06:16Z",
+          "type": "push_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": "gdurazo@pagerduty.com",
+          "id": "PXYIHJI",
+          "started_at": "2026-04-10T16:07:14Z",
+          "type": "email_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": "+14242424262",
+          "id": "PTMXH7V",
+          "started_at": "2026-04-10T16:08:14Z",
+          "type": "sms_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        },
+        {
+          "address": null,
+          "id": "P9DLFFF",
+          "started_at": "2026-04-10T16:09:18Z",
+          "type": "push_notification",
+          "user": {
+            "html_url": "https://pdt-gaberduty.pd-staging.com/users/PGWQHXP",
+            "id": "PGWQHXP",
+            "self": "https://api.pd-staging.com/users/PGWQHXP",
+            "summary": "Gabriel Durazo",
+            "type": "user_reference"
+          }
+        }
+      ],
+      "offset": 0,
+      "total": null
+    }
+  }
+}
